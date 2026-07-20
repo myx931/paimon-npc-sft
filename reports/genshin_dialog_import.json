@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "repository": "https://github.com/mrzjy/GenshinDialog",
+  "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+  "file_count": 8,
+  "files": [
+    {
+      "path": "data/raw/genshin_dialog_c06fa26/dialog_CHS.jsonl",
+      "sha256": "ce98de05799f11e80d850cd97799cdeaf89307e7d8a6dcb6977309924f7ce45a",
+      "top_level_record_count": 10,
+      "accepted_record_count": 6
+    },
+    {
+      "path": "data/raw/genshin_dialog_c06fa26/quest_CHS.jsonl",
+      "sha256": "5ce3521e23efd8dc90778e1250f6ac3a283fec37ec60bffe98b5585980b8e941",
+      "top_level_record_count": 3,
+      "accepted_record_count": 45
+    },
+    {
+      "path": "data/raw/genshin_dialog_c06fa26/raw_dialog_CHS.jsonl",
+      "sha256": "f94aa25617e0325a1f63100f5edb2034aaba137a82f968b897b6cc5ce56eb117",
+      "top_level_record_count": 10,
+      "accepted_record_count": 5
+    },
+    {
+      "path": "data/raw/genshin_dialog_c06fa26/talk_activity_CHS.jsonl",
+      "sha256": "5cdfe362fd478cf4558dcb7eb7bd769d4df55de5236a2afec5b8b249e8c2568e",
+      "top_level_record_count": 3,
+      "accepted_record_count": 2
+    },
+    {
+      "path": "data/raw/genshin_dialog_c06fa26/talk_blossom_CHS.jsonl",
+      "sha256": "511a1f57df4a419a16e379f9f722d57c811293ae0be69d31d5e828bd0f1e7877",
+      "top_level_record_count": 3,
+      "accepted_record_count": 0
+    },
+    {
+      "path": "data/raw/genshin_dialog_c06fa26/talk_coop_CHS.jsonl",
+      "sha256": "f53d87e814e424b7c13e587c234b16be0c9249126f563a75e55d2053d21e68ae",
+      "top_level_record_count": 3,
+      "accepted_record_count": 0
+    },
+    {
+      "path": "data/raw/genshin_dialog_c06fa26/talk_gadget_CHS.jsonl",
+      "sha256": "d317540fa34b8a25dd38ee90b7b53684beabf4285d11a1b60657133703c1af79",
+      "top_level_record_count": 3,
+      "accepted_record_count": 0
+    },
+    {
+      "path": "data/raw/genshin_dialog_c06fa26/talk_npc_CHS.jsonl",
+      "sha256": "085d7190021a80444e75306551ba645b49dc836196604698589fb6fe14704aa2",
+      "top_level_record_count": 3,
+      "accepted_record_count": 0
+    }
+  ],
+  "accepted_record_count": 58,
+  "rejection_reasons": {
+    "missing_context": 11,
+    "same_speaker_context": 33
+  },
+  "source_group_count": 14,
+  "business_outputs_written": true
+}

@@ -1,0 +1,15 @@
+{
+  "accepted": 1,
+  "completion_tokens": 152,
+  "cumulative_completion_tokens": 96254,
+  "cumulative_prompt_tokens": 403481,
+  "elapsed_seconds": 3.44,
+  "estimated_cost_usd_cache_miss_upper_bound": 0.259255,
+  "existing": 1999,
+  "failed": 0,
+  "failed_record_ids": [],
+  "max_cost_usd": 0.6,
+  "model": "deepseek-v4-pro",
+  "prompt_tokens": 615,
+  "requested": 1
+}

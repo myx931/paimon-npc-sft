@@ -1,0 +1,477 @@
+{
+  "field_names": [
+    "previous_speaker",
+    "previous_text",
+    "raw_locator",
+    "scene",
+    "source_id",
+    "source_url",
+    "source_version",
+    "speaker",
+    "text"
+  ],
+  "input": {
+    "directory": "data/interim",
+    "files": [
+      "data/interim/genshin_dialog_paimon.jsonl"
+    ],
+    "limit": null
+  },
+  "null_rate": {
+    "previous_speaker": 0.0,
+    "previous_text": 0.0,
+    "raw_locator": 0.0,
+    "scene": 0.0,
+    "source_id": 0.0,
+    "source_url": 0.0,
+    "source_version": 0.0,
+    "speaker": 0.0,
+    "text": 0.0
+  },
+  "parameters": {
+    "sample_size": 20,
+    "seed": 42
+  },
+  "record_count": 58,
+  "schema_version": "1.0",
+  "source_traceability": {
+    "complete_record_rate": 1.0,
+    "required_fields": [
+      "source_id",
+      "source_url",
+      "source_version"
+    ]
+  },
+  "speaker_distribution": {
+    "派蒙": 58
+  },
+  "target_speaker": {
+    "aliases": [
+      "paimon",
+      "派蒙"
+    ],
+    "context_missing_rate": 0.0,
+    "exact_duplicate_rate": 0.137931,
+    "record_count": 58,
+    "samples": [
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "菲尔戈黛特",
+          "previous_text": "哼哼...被这种小事吓到,亏他曾经还是江洋大盗。",
+          "raw_locator": {
+            "dialog_index": 0,
+            "file": "extracted_quest/quest_CHS.jsonl",
+            "item_id": 73,
+            "main_quest_id": 1003,
+            "subquest_index": 7
+          },
+          "scene": "望舒",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:quest:1003",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_quest/quest_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "戈黛特老板好像不怎么怕鬼的样子?"
+        },
+        "row": 41
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "旅行者",
+          "previous_text": "派蒙知道具体地点吗?",
+          "raw_locator": {
+            "dialog_index": 0,
+            "file": "extracted_quest/quest_CHS.jsonl",
+            "item_id": 8,
+            "main_quest_id": 1000,
+            "subquest_index": 1
+          },
+          "scene": "请仙",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:quest:1000",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_quest/quest_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "既然时间都是温迪提醒的,我当然也...不知道地点啦。"
+        },
+        "row": 8
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "求职招聘互助板",
+          "previous_text": "「招聘者可以描述需要的人才类型与联系方式。」",
+          "raw_locator": {
+            "conversation_index": 2,
+            "file": "extracted_dialog/dialog_CHS.jsonl",
+            "turn_index": 2
+          },
+          "scene": "dialog",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:dialog:2",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_dialog/dialog_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "...为什么全都是「冒险家协会,蒙德支部」发布的招募信息?"
+        },
+        "row": 2
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "魈",
+          "previous_text": "这是...?",
+          "raw_locator": {
+            "dialog_index": 0,
+            "file": "extracted_quest/quest_CHS.jsonl",
+            "item_id": 118,
+            "main_quest_id": 1003,
+            "subquest_index": 14
+          },
+          "scene": "望舒",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:quest:1003",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_quest/quest_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "是你最喜欢的杏仁豆腐,和这位异国旅行者的拿手好菜,充满异国风情的沙拉喔。"
+        },
+        "row": 48
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "旅行者",
+          "previous_text": "魔法飞行用到的是哪块肌肉啊。",
+          "raw_locator": {
+            "dialog_index": 0,
+            "file": "extracted_quest/quest_CHS.jsonl",
+            "item_id": 91,
+            "main_quest_id": 1000,
+            "subquest_index": 12
+          },
+          "scene": "请仙",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:quest:1000",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_quest/quest_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "缺乏同情心!我的幻肢明明就跑得很累——啊!对了!"
+        },
+        "row": 18
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "旅行者",
+          "previous_text": "希望能从岩神那里得到线索...",
+          "raw_locator": {
+            "dialog_index": 0,
+            "file": "extracted_quest/quest_CHS.jsonl",
+            "item_id": 70,
+            "main_quest_id": 1000,
+            "subquest_index": 7
+          },
+          "scene": "请仙",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:quest:1000",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_quest/quest_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "好了,既然已经许过愿了,那我们就在这里等仪式开始吧。"
+        },
+        "row": 16
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "旅行者",
+          "previous_text": "#希望早点找到{MATEAVATAR#SEXPRO[INFO_MALE_PRONOUN_BROTHER|INFO_FEMALE_PRONOUN_SISTER]}...",
+          "raw_locator": {
+            "dialog_index": 0,
+            "file": "extracted_quest/quest_CHS.jsonl",
+            "item_id": 61,
+            "main_quest_id": 1000,
+            "subquest_index": 6
+          },
+          "scene": "请仙",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:quest:1000",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_quest/quest_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "谢谢!"
+        },
+        "row": 15
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "观海",
+          "previous_text": "不过,希望你们的行程愉快!璃月欢迎你们!",
+          "raw_locator": {
+            "dialog_index": 0,
+            "file": "extracted_quest/quest_CHS.jsonl",
+            "item_id": 19,
+            "main_quest_id": 1000,
+            "subquest_index": 2
+          },
+          "scene": "请仙",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:quest:1000",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_quest/quest_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "谢谢!那么请问在哪里才能看到那个「请仙典仪」呢?"
+        },
+        "row": 9
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "标识牌",
+          "previous_text": "「夏日特供葡萄汁 两瓶一摩拉」",
+          "raw_locator": {
+            "dialog_id": 3470802,
+            "file": "extracted_dialog/raw_dialog_CHS.jsonl",
+            "group_id": 7,
+            "predecessor_id": 3470801
+          },
+          "scene": "raw-dialog",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:raw-dialog:extracted_dialog/raw_dialog_CHS.jsonl:7",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_dialog/raw_dialog_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "居然有这么好的事!"
+        },
+        "row": 55
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "旅行者",
+          "previous_text": "派蒙知道具体时间吗?",
+          "raw_locator": {
+            "dialog_index": 0,
+            "file": "extracted_quest/quest_CHS.jsonl",
+            "item_id": 6,
+            "main_quest_id": 1000,
+            "subquest_index": 1
+          },
+          "scene": "请仙",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:quest:1000",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_quest/quest_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "唔...说不定是今天,也说不定是明天的样子..."
+        },
+        "row": 7
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "小冥",
+          "previous_text": "大丘丘病了♪,二丘丘瞧♪...",
+          "raw_locator": {
+            "dialog_index": 0,
+            "file": "extracted_quest/quest_CHS.jsonl",
+            "item_id": 97,
+            "main_quest_id": 1003,
+            "subquest_index": 12
+          },
+          "scene": "望舒",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:quest:1003",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_quest/quest_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "呼...呼...终于抓到你了,真是累人。"
+        },
+        "row": 44
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "旅行者",
+          "previous_text": "「大红莲麻辣火史莱姆」吧。",
+          "raw_locator": {
+            "dialog_index": 0,
+            "file": "extracted_quest/quest_CHS.jsonl",
+            "item_id": 40,
+            "main_quest_id": 1003,
+            "subquest_index": 2
+          },
+          "scene": "望舒",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:quest:1003",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_quest/quest_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "哇,听起来很新奇,想吃吃看!"
+        },
+        "row": 35
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "公示",
+          "previous_text": "「附近没有盗宝团出没,保护好您的财产及人身安全没有必要」",
+          "raw_locator": {
+            "conversation_index": 6,
+            "file": "extracted_dialog/dialog_CHS.jsonl",
+            "turn_index": 1
+          },
+          "scene": "dialog",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:dialog:6",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_dialog/dialog_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "咦?里面有些字好像被人改过?"
+        },
+        "row": 6
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "言笑",
+          "previous_text": "而且就在刚才!刚才...我在厨房...也看见了...不太对劲的东西...",
+          "raw_locator": {
+            "dialog_index": 0,
+            "file": "extracted_quest/quest_CHS.jsonl",
+            "item_id": 57,
+            "main_quest_id": 1003,
+            "subquest_index": 4
+          },
+          "scene": "望舒",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:quest:1003",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_quest/quest_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "(这位大厨看起来这么凶恶,说起灵异话题来,语气就变得很虚弱呢。)"
+        },
+        "row": 38
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "削月筑阳真君",
+          "previous_text": "那么,重归正题——旅者,说出你的来意。",
+          "raw_locator": {
+            "dialog_index": 0,
+            "file": "extracted_quest/quest_CHS.jsonl",
+            "item_id": 17,
+            "main_quest_id": 1002,
+            "subquest_index": 3
+          },
+          "scene": "惊变",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:quest:1002",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_quest/quest_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "其实..."
+        },
+        "row": 28
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "便条",
+          "previous_text": "「到城里喝酒去了。暂时歇业。店主 留」",
+          "raw_locator": {
+            "conversation_index": 3,
+            "file": "extracted_dialog/dialog_CHS.jsonl",
+            "turn_index": 1
+          },
+          "scene": "dialog",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:dialog:3",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_dialog/dialog_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "蒙德人真的很喜欢喝酒呢..."
+        },
+        "row": 3
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "标识牌",
+          "previous_text": "「已售罄 多谢惠顾」",
+          "raw_locator": {
+            "dialog_id": 3470804,
+            "file": "extracted_dialog/raw_dialog_CHS.jsonl",
+            "group_id": 7,
+            "predecessor_id": 3470803
+          },
+          "scene": "raw-dialog",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:raw-dialog:extracted_dialog/raw_dialog_CHS.jsonl:7",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_dialog/raw_dialog_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "好吧..."
+        },
+        "row": 56
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "小冥",
+          "previous_text": "五丘丘死了♪,六丘丘抬♪...",
+          "raw_locator": {
+            "dialog_index": 0,
+            "file": "extracted_quest/quest_CHS.jsonl",
+            "item_id": 101,
+            "main_quest_id": 1003,
+            "subquest_index": 12
+          },
+          "scene": "望舒",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:quest:1003",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_quest/quest_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "有没有在听我说话啊!"
+        },
+        "row": 46
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "博来",
+          "previous_text": "第一时间了解今年的神谕,说不定就能快人一步,抢占发财的先机!",
+          "raw_locator": {
+            "dialog_index": 0,
+            "file": "extracted_quest/quest_CHS.jsonl",
+            "item_id": 50,
+            "main_quest_id": 1000,
+            "subquest_index": 4
+          },
+          "scene": "请仙",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:quest:1000",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_quest/quest_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "发...发财!那么请问在哪里才能看到那个「请仙典仪」呢?"
+        },
+        "row": 14
+      },
+      {
+        "file": "data/interim/genshin_dialog_paimon.jsonl",
+        "record": {
+          "previous_speaker": "便条",
+          "previous_text": "「有朋友来找我喝酒。暂时歇业。店主 留」",
+          "raw_locator": {
+            "dialog_id": 3470202,
+            "file": "extracted_dialog/raw_dialog_CHS.jsonl",
+            "group_id": 1,
+            "predecessor_id": 3470201
+          },
+          "scene": "raw-dialog",
+          "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:raw-dialog:extracted_dialog/raw_dialog_CHS.jsonl:1",
+          "source_url": "https://github.com/mrzjy/GenshinDialog/blob/c06fa26faf00ad5923d6b9b897d6b021255f675d/extracted_dialog/raw_dialog_CHS.jsonl",
+          "source_version": "c06fa26faf00ad5923d6b9b897d6b021255f675d",
+          "speaker": "派蒙",
+          "text": "蒙德人真的这么喜欢喝酒吗?"
+        },
+        "row": 52
+      }
+    ],
+    "text_count": 58,
+    "text_length": {
+      "max": 40,
+      "mean": 17.672,
+      "median": 14.0,
+      "min": 3
+    }
+  }
+}

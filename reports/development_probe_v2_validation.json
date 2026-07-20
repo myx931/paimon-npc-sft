@@ -1,0 +1,8 @@
+{
+  "business_outputs_written": true,
+  "exact_prompt_overlap_count": 0,
+  "overlap_probe_ids": [],
+  "passed": true,
+  "probe_count": 12,
+  "schema_version": "1.0"
+}

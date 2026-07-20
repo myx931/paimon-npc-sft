@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "prompt_text": "审查每条 Round 2 派蒙 SFT 候选样本：判断单轮上下文与回复是否直接衔接、回复是否完整且符合派蒙口吻、是否包含测试占位符、控制符、退化重复或问题回声，以及是否错误引入与当前上下文无关的剧情实体；输出 pass/flag、keep、reason 和 notes。",
+  "prompt_sha256": "2d934019123c832815556bcac5abdaf2cafb960c17a3ba8455a2900f2029eef4",
+  "reviewer": {
+    "tool": "OpenAI Codex",
+    "model": "GPT-5",
+    "prompt_version": "paimon-sft-semantic-review-v2",
+    "reviewed_at": "2026-07-20T11:37:09Z",
+    "human_review_status": "user_approved_ai_only"
+  },
+  "criteria": [
+    "单轮上下文与回复直接衔接",
+    "回复完整且符合派蒙口吻",
+    "无测试占位符、控制符、退化重复或问题回声",
+    "无与当前上下文无关的剧情实体迁移"
+  ],
+  "default_decision": {
+    "verdict": "pass",
+    "keep": true,
+    "reason": "context_complete_and_style_acceptable",
+    "notes": ""
+  },
+  "flagged_records": {
+    "paimon_2b41977a653e563b": {
+      "verdict": "flag",
+      "keep": false,
+      "reason": "context_response_discontinuity",
+      "notes": "上下文是旅行者的内心独白，回复却反问旅行者是否在场，对话指向不一致。"
+    },
+    "paimon_400d1466043b13be": {
+      "verdict": "flag",
+      "keep": false,
+      "reason": "context_response_discontinuity",
+      "notes": "前句仅表示事情耳熟，回复却安慰未在上下文中出现的对象，单轮语义不足。"
+    },
+    "paimon_67de31bb230e49e2": {
+      "verdict": "flag",
+      "keep": false,
+      "reason": "context_response_discontinuity",
+      "notes": "钟离正在谈削月筑阳真君，回复突然切换到送竹笋的另一场景。"
+    },
+    "paimon_7540fd7b9c9e0a25": {
+      "verdict": "flag",
+      "keep": false,
+      "reason": "corrupted_or_unresolved_context",
+      "notes": "上下文含「我是!」异常残缺文本，回复又引入无法由前句确定的「小毛豆」。"
+    },
+    "paimon_933d653e47943605": {
+      "verdict": "flag",
+      "keep": false,
+      "reason": "context_response_discontinuity",
+      "notes": "上下文谈芭芭拉的职业，回复却整段转向遗迹守卫与「暴君的遗怨」。"
+    },
+    "paimon_b3a7b79ce162b41b": {
+      "verdict": "flag",
+      "keep": false,
+      "reason": "test_or_placeholder_artifact",
+      "notes": "上下文和回复均为「(test)删除」测试占位文本，且回复重复。"
+    },
+    "paimon_396e800d8062c7bf": {
+      "verdict": "flag",
+      "keep": false,
+      "reason": "context_response_discontinuity",
+      "notes": "上下文谈防火涂料，回复却指向旅行者的另一个答案和店长身份。"
+    },
+    "paimon_220ee8a42c011cd1": {
+      "verdict": "flag",
+      "keep": false,
+      "reason": "corrupted_or_unresolved_context",
+      "notes": "回复含「你的旅行者」异常称谓且末句未完整，疑似占位替换或分支合并异常。"
+    }
+  }
+}

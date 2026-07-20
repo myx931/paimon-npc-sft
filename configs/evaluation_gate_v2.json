@@ -1,0 +1,13 @@
+{
+  "schema_version": "2.0",
+  "very_short_max_characters": 12,
+  "maximum_very_short_ratio": 0.1,
+  "maximum_degenerate_repetition_count": 0,
+  "maximum_exact_prompt_echo_count": 0,
+  "minimum_mean_response_characters": 25,
+  "maximum_mean_response_characters": 220,
+  "require_complete_fixed_set": true,
+  "require_human_blind_review": true,
+  "minimum_human_after_win_rate": 0.55,
+  "maximum_human_both_bad_rate": 0.1
+}

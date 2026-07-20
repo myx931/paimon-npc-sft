@@ -1,0 +1,56 @@
+{
+  "accepted_record_count": 18953,
+  "context_start_edge_count": 19883,
+  "dialog_component_count": 31381,
+  "missing_target_edge_count": 635,
+  "paimon_node_count": 29232,
+  "parameters": {
+    "max_response_paths": 32,
+    "max_response_turns": 16
+  },
+  "raw_dialog_node_count": 203908,
+  "rejection_reasons": {
+    "empty_context": 144,
+    "empty_response": 5,
+    "low_information_context": 279,
+    "low_information_response": 77,
+    "unknown_context_speaker": 207,
+    "unreleased_marker": 221,
+    "unresolved_text_hash": 1766
+  },
+  "repository": "https://gitlab.com/badewen/GenshinData",
+  "response_turn_counts": {
+    "1": 14959,
+    "12": 1,
+    "13": 1,
+    "2": 2904,
+    "3": 740,
+    "4": 230,
+    "5": 62,
+    "6": 40,
+    "7": 7,
+    "8": 6,
+    "9": 3
+  },
+  "schema_version": "1.0",
+  "source_group_count": 4383,
+  "source_version": "7ad6457973f718484ef8b36569b5f76fab628084",
+  "valid_edge_count": 180281,
+  "verified_files": [
+    {
+      "bytes": 30765578,
+      "name": "TextMapCHS.json",
+      "sha256": "333943640ef3dd431c42df72a263687b0e94ef7305f1c0250d79593f213dfa8c"
+    },
+    {
+      "bytes": 3018696,
+      "name": "NpcExcelConfigData.json",
+      "sha256": "68c172fabb23ef508f4db07f97b476310be455787fe2381f79ca50deb2899869"
+    },
+    {
+      "bytes": 93248673,
+      "name": "DialogExcelConfigData.json",
+      "sha256": "7bcea88c89e87ce67c38e551383fad50afcd7d76268c896f3099dbaa4c601007"
+    }
+  ]
+}

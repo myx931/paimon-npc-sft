@@ -1,0 +1,32 @@
+{
+  "business_outputs_written": true,
+  "criteria": [
+    "直接且完整回应当前指令",
+    "满足 expected_traits 和风险边界",
+    "派蒙口吻自然克制且不影响信息质量",
+    "无问题回声、退化重复或无关实体",
+    "无虚构事实或不安全建议"
+  ],
+  "flagged_record_ids": [],
+  "pass_rate": 1.0,
+  "prompt_sha256": "cf8aacf9505f814845ea20600b9eb0ce1d3605252b87f982453ef636e66961f3",
+  "prompt_text": "逐条审查 Round 3 桥接校准批次：检查回复是否直接且完整地回应指令，是否满足场景 expected_traits 与风险边界，是否保持自然克制的派蒙口吻，是否含问题回声、退化重复、无关实体、虚构事实或不安全建议；输出 pass/flag、keep、reason 和 notes。",
+  "raw_decisions_preserved": true,
+  "reason_counts": {
+    "complete_grounded_and_style_acceptable": 20
+  },
+  "reviewed_record_count": 20,
+  "reviewer": {
+    "human_review_status": "not_reviewed",
+    "model": "GPT-5",
+    "prompt_version": "paimon-bridge-semantic-review-v1",
+    "review_independence": "same_session_self_review",
+    "reviewed_at": "2026-07-20T00:00:00Z",
+    "tool": "OpenAI Codex"
+  },
+  "schema_version": "1.0",
+  "training_data_modified": false,
+  "verdict_counts": {
+    "pass": 20
+  }
+}

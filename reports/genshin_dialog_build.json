@@ -1,0 +1,73 @@
+{
+  "accepted_record_count": 53,
+  "input_record_count": 58,
+  "leakage_check": {
+    "exact_content_hash_overlaps": {
+      "train__test": [],
+      "train__validation": [],
+      "validation__test": []
+    },
+    "passed": true,
+    "source_id_overlaps": {
+      "train__test": [],
+      "train__validation": [],
+      "validation__test": []
+    }
+  },
+  "parameters": {
+    "language": "zh-CN",
+    "ratios": {
+      "test": 0.1,
+      "train": 0.8,
+      "validation": 0.1
+    },
+    "seed": 42
+  },
+  "rejected_record_count": 5,
+  "rejected_records": [
+    {
+      "file": "data/interim/genshin_dialog_paimon.jsonl",
+      "reason": "exact_duplicate",
+      "row": 52,
+      "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:raw-dialog:extracted_dialog/raw_dialog_CHS.jsonl:1"
+    },
+    {
+      "file": "data/interim/genshin_dialog_paimon.jsonl",
+      "reason": "exact_duplicate",
+      "row": 53,
+      "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:raw-dialog:extracted_dialog/raw_dialog_CHS.jsonl:2"
+    },
+    {
+      "file": "data/interim/genshin_dialog_paimon.jsonl",
+      "reason": "exact_duplicate",
+      "row": 54,
+      "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:raw-dialog:extracted_dialog/raw_dialog_CHS.jsonl:4"
+    },
+    {
+      "file": "data/interim/genshin_dialog_paimon.jsonl",
+      "reason": "exact_duplicate",
+      "row": 55,
+      "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:raw-dialog:extracted_dialog/raw_dialog_CHS.jsonl:7"
+    },
+    {
+      "file": "data/interim/genshin_dialog_paimon.jsonl",
+      "reason": "exact_duplicate",
+      "row": 56,
+      "source_id": "genshin-dialog:c06fa26faf00ad5923d6b9b897d6b021255f675d:raw-dialog:extracted_dialog/raw_dialog_CHS.jsonl:7"
+    }
+  ],
+  "rejection_reasons": {
+    "exact_duplicate": 5
+  },
+  "schema_version": "1.0",
+  "split_record_counts": {
+    "test": 1,
+    "train": 51,
+    "validation": 1
+  },
+  "split_source_counts": {
+    "test": 1,
+    "train": 8,
+    "validation": 1
+  }
+}

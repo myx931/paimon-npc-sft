@@ -1,0 +1,19 @@
+{
+  "command_preview": "USE_HF=1 .venv/bin/swift sft --model .cache/huggingface/hub/models--Qwen--Qwen3.5-2B/snapshots/15852e8c16360a2fea060d615a32b45270f8a8fc --template qwen3_5 --dataset data/processed/paimon_mixed_v3/train.jsonl --val_dataset data/processed/paimon_mixed_v3/validation.jsonl --split_dataset_ratio 0 --strict true --tuner_type lora --torch_dtype bfloat16 --quant_method bnb --quant_bits 4 --bnb_4bit_compute_dtype bfloat16 --bnb_4bit_quant_type nf4 --bnb_4bit_use_double_quant true --lora_rank 8 --lora_alpha 16 --lora_dropout 0.05 --target_modules q_proj k_proj v_proj o_proj --num_train_epochs 1 --per_device_train_batch_size 8 --per_device_eval_batch_size 8 --gradient_accumulation_steps 1 --gradient_checkpointing false --learning_rate 2e-05 --max_length 256 --warmup_ratio 0.05 --eval_steps 100 --save_steps 100 --save_total_limit 3 --logging_steps 5 --seed 42 --data_seed 42 --packing false --padding_free false --add_non_thinking_prefix true --output_dir outputs/qwen3_5_2b_qlora_v3_mixed --add_version true --report_to none",
+  "gpu_training_started": false,
+  "local_model_available": true,
+  "local_model_snapshot": ".cache/huggingface/hub/models--Qwen--Qwen3.5-2B/snapshots/15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "model_download_attempted": false,
+  "passed": true,
+  "preflight_only": true,
+  "source_id_overlap": [],
+  "swift_executable_available": true,
+  "train": {
+    "record_count": 2003,
+    "source_id_count": 663
+  },
+  "validation": {
+    "record_count": 412,
+    "source_id_count": 129
+  }
+}

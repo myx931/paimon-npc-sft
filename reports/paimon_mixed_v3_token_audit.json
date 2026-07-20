@@ -1,0 +1,26 @@
+{
+  "business_outputs_written": true,
+  "component_counts": {
+    "reviewed_bridge": 1878,
+    "reviewed_game_dialogue": 1000
+  },
+  "maximum_allowed_tokens": 256,
+  "method": "qwen_chat_template_exact",
+  "over_limit_count": 0,
+  "over_limit_record_ids": [],
+  "passed": true,
+  "record_count": 2878,
+  "schema_version": "1.0",
+  "split_record_counts": {
+    "test": 463,
+    "train": 2003,
+    "validation": 412
+  },
+  "token_stats": {
+    "max": 246,
+    "mean": 133.555,
+    "min": 90,
+    "total": 384371
+  },
+  "tokenizer_path": ".cache/huggingface/hub/models--Qwen--Qwen3.5-2B/snapshots/15852e8c16360a2fea060d615a32b45270f8a8fc"
+}

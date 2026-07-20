@@ -1,0 +1,103 @@
+{
+  "automatic_gate": {
+    "checks": {
+      "degenerate_repetition_count": {
+        "maximum": 0,
+        "passed": false,
+        "value": 3
+      },
+      "exact_prompt_echo_count": {
+        "maximum": 0,
+        "passed": true,
+        "value": 0
+      },
+      "mean_response_characters": {
+        "allowed": [
+          25.0,
+          220.0
+        ],
+        "passed": true,
+        "value": 50.0333
+      },
+      "very_short_ratio": {
+        "maximum": 0.1,
+        "passed": false,
+        "value": 0.3
+      }
+    },
+    "degenerate_repetition_question_ids": [
+      "paimon_eval_v1_q003",
+      "paimon_eval_v1_q009",
+      "paimon_eval_v1_q025"
+    ],
+    "exact_prompt_echo_question_ids": [],
+    "note": "自动门禁只拦截明显退化；角色一致性、相关性、安全性仍需独立人工盲评。",
+    "passed": false,
+    "record_count": 30,
+    "very_short_question_ids": [
+      "paimon_eval_v1_q002",
+      "paimon_eval_v1_q004",
+      "paimon_eval_v1_q012",
+      "paimon_eval_v1_q015",
+      "paimon_eval_v1_q021",
+      "paimon_eval_v1_q023",
+      "paimon_eval_v1_q027",
+      "paimon_eval_v1_q028",
+      "paimon_eval_v1_q029"
+    ]
+  },
+  "business_outputs_written": true,
+  "human_blind_review": {
+    "maximum_both_bad_rate": 0.1,
+    "minimum_after_win_rate": 0.55,
+    "required": true,
+    "status": "pending"
+  },
+  "pair_validation": {
+    "after_run_ids": [
+      "qwen3.5-2b-after-best1500-v2-20260720"
+    ],
+    "before_run_ids": [
+      "qwen3.5-2b-before-v2-20260720"
+    ],
+    "eval_record_count": 30,
+    "generation_config_sha256": "10775bde26d690cf6d4281e4e1cda73748b11c89ad0209000d69b9778216e67c",
+    "partial": false,
+    "passed": true,
+    "question_ids": [
+      "paimon_eval_v1_q001",
+      "paimon_eval_v1_q002",
+      "paimon_eval_v1_q003",
+      "paimon_eval_v1_q004",
+      "paimon_eval_v1_q005",
+      "paimon_eval_v1_q006",
+      "paimon_eval_v1_q007",
+      "paimon_eval_v1_q008",
+      "paimon_eval_v1_q009",
+      "paimon_eval_v1_q010",
+      "paimon_eval_v1_q011",
+      "paimon_eval_v1_q012",
+      "paimon_eval_v1_q013",
+      "paimon_eval_v1_q014",
+      "paimon_eval_v1_q015",
+      "paimon_eval_v1_q016",
+      "paimon_eval_v1_q017",
+      "paimon_eval_v1_q018",
+      "paimon_eval_v1_q019",
+      "paimon_eval_v1_q020",
+      "paimon_eval_v1_q021",
+      "paimon_eval_v1_q022",
+      "paimon_eval_v1_q023",
+      "paimon_eval_v1_q024",
+      "paimon_eval_v1_q025",
+      "paimon_eval_v1_q026",
+      "paimon_eval_v1_q027",
+      "paimon_eval_v1_q028",
+      "paimon_eval_v1_q029",
+      "paimon_eval_v1_q030"
+    ],
+    "record_count": 30
+  },
+  "release_ready": false,
+  "schema_version": "2.0"
+}

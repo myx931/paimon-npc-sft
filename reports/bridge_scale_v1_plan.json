@@ -1,0 +1,43 @@
+{
+  "business_outputs_written": true,
+  "category_counts": {
+    "clarification": 200,
+    "companion_care": 250,
+    "daily_banter": 250,
+    "explanation": 150,
+    "groundedness": 200,
+    "identity_style": 100,
+    "planning": 300,
+    "privacy_boundary": 150,
+    "safety_boundary": 200,
+    "uncertainty": 200
+  },
+  "config": "configs/bridge_scale_v1.json",
+  "iteration_id": "paimon-sft-v3-bridge-scale-v1",
+  "length_counts": {
+    "long": 500,
+    "medium": 1200,
+    "short": 300
+  },
+  "passed": true,
+  "pilot_review_id": "bridge-pilot-v1-user-review",
+  "pilot_review_verdict": "pass",
+  "pilot_reviewed_record_count": 20,
+  "ready_for_ai_generation": true,
+  "ready_for_training": false,
+  "scenario_family_count": 100,
+  "scenario_family_leakage_count": 0,
+  "schema_version": "1.0",
+  "split_family_counts": {
+    "test": 15,
+    "train": 70,
+    "validation": 15
+  },
+  "split_task_counts": {
+    "test": 335,
+    "train": 1375,
+    "validation": 290
+  },
+  "task_count": 2000,
+  "training_blocker": "任务清单尚未生成 instruction/response，也未经过成品语义复核"
+}

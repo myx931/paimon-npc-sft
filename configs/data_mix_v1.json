@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "metric": "response_characters",
+  "strategy": "preserve_natural_distribution_with_drift_guard",
+  "buckets": [
+    {
+      "name": "short",
+      "min_length": 2,
+      "max_length": 10,
+      "min_ratio": 0.12,
+      "max_ratio": 0.25
+    },
+    {
+      "name": "medium",
+      "min_length": 11,
+      "max_length": 50,
+      "min_ratio": 0.6,
+      "max_ratio": 0.78
+    },
+    {
+      "name": "long",
+      "min_length": 51,
+      "max_length": null,
+      "min_ratio": 0.08,
+      "max_ratio": 0.2
+    }
+  ]
+}

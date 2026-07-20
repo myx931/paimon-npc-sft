@@ -1,0 +1,11 @@
+{
+  "business_outputs_written": true,
+  "input_count": 2000,
+  "input_paths": [
+    "data/interim/bridge_generated_batch_001.jsonl",
+    "data/interim/bridge_generated_deepseek_v4_pro_v2.jsonl"
+  ],
+  "kept_count": 1991,
+  "quarantined_count": 9,
+  "schema_version": "1.0"
+}

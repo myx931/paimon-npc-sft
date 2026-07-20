@@ -20,7 +20,6 @@ CONTEXT_FIELDS: tuple[str, ...] = ("previous_text", "context", "history")
 SOURCE_FIELDS: tuple[str, ...] = (
     "source_id",
     "source_url",
-    "source_license",
     "source_version",
 )
 TARGET_SPEAKERS: frozenset[str] = frozenset({"派蒙", "paimon"})

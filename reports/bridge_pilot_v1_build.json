@@ -1,0 +1,77 @@
+{
+  "business_outputs_written": true,
+  "category_counts": {
+    "clarification": 2,
+    "companion_care": 2,
+    "daily_banter": 2,
+    "explanation": 2,
+    "groundedness": 2,
+    "identity_style": 2,
+    "planning": 2,
+    "privacy_boundary": 2,
+    "safety_boundary": 2,
+    "uncertainty": 2
+  },
+  "config": "configs/bridge_data_v1.json",
+  "human_review_status_counts": {
+    "not_reviewed": 20
+  },
+  "input_path": "data/fixtures/bridge_pilot_v1.jsonl",
+  "input_record_count": 20,
+  "iteration_id": "paimon-sft-v3-bridge-pilot",
+  "leakage_check": {
+    "exact_content_hash_overlaps": {
+      "train__test": [],
+      "train__validation": [],
+      "validation__test": []
+    },
+    "passed": true,
+    "source_id_overlaps": {
+      "train__test": [],
+      "train__validation": [],
+      "validation__test": []
+    }
+  },
+  "output_record_count": 20,
+  "passed": true,
+  "protected_prompt_count": 38,
+  "protected_prompt_overlap_count": 0,
+  "ready_for_scale_up": false,
+  "scale_up_blocker": "pilot 需先完成独立 AI 语义审查和人工抽查",
+  "scenario_family_counts": {
+    "ambiguous_request": 2,
+    "companion_identity": 2,
+    "food_tease": 2,
+    "frustration_support": 2,
+    "incomplete_evidence": 2,
+    "missing_context": 2,
+    "physical_risk": 2,
+    "private_information": 2,
+    "simple_explanation": 2,
+    "trip_preparation": 2
+  },
+  "schema_version": "1.0",
+  "split_record_counts": {
+    "test": 4,
+    "train": 14,
+    "validation": 2
+  },
+  "split_scenario_families": {
+    "test": [
+      "companion_identity",
+      "missing_context"
+    ],
+    "train": [
+      "ambiguous_request",
+      "food_tease",
+      "frustration_support",
+      "incomplete_evidence",
+      "physical_risk",
+      "private_information",
+      "trip_preparation"
+    ],
+    "validation": [
+      "simple_explanation"
+    ]
+  }
+}

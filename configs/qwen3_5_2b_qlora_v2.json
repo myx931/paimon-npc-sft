@@ -1,0 +1,51 @@
+{
+  "schema_version": "2.0",
+  "framework": "ms-swift",
+  "task": "sft",
+  "model": {
+    "id": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+    "template": "qwen3_5",
+    "torch_dtype": "bfloat16",
+    "use_hf": true,
+    "cache_dir": ".cache/huggingface",
+    "local_files_only": true
+  },
+  "data": {
+    "train_path": "data/processed/genshin_data_v2_reviewed/train.jsonl",
+    "validation_path": "data/processed/genshin_data_v2_reviewed/validation.jsonl",
+    "strict": true,
+    "max_length": 1024
+  },
+  "quantization": {
+    "method": "bnb",
+    "bits": 4,
+    "compute_dtype": "bfloat16",
+    "quant_type": "nf4",
+    "use_double_quant": true
+  },
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "target_modules": "all-linear"
+  },
+  "training": {
+    "num_train_epochs": 1,
+    "per_device_train_batch_size": 8,
+    "per_device_eval_batch_size": 8,
+    "gradient_accumulation_steps": 1,
+    "gradient_checkpointing": false,
+    "learning_rate": 0.00002,
+    "warmup_ratio": 0.05,
+    "eval_steps": 100,
+    "save_steps": 100,
+    "save_total_limit": 7,
+    "logging_steps": 5,
+    "seed": 42,
+    "packing": false,
+    "padding_free": false,
+    "add_non_thinking_prefix": true
+  },
+  "output_dir": "outputs/qwen3_5_2b_qlora_v2"
+}

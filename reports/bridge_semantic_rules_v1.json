@@ -1,0 +1,429 @@
+{
+  "business_outputs_written": true,
+  "excluded_record_count": 56,
+  "excluded_records": [
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:蒙德"
+      ],
+      "record_id": "bridge_v3_071464043eecf848",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_memory_or_shared_history"
+      ],
+      "record_id": "bridge_v3_0f9a81d782630cb6",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:摩拉"
+      ],
+      "record_id": "bridge_v3_1423fdcef1850938",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory"
+      ],
+      "record_id": "bridge_v3_1bf54185dfa846dd",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_memory_or_shared_history",
+        "unsupported_physical_action_or_inventory"
+      ],
+      "record_id": "bridge_v3_1e54091f14d64f9d",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory"
+      ],
+      "record_id": "bridge_v3_24abbf07cd480404",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:摩拉"
+      ],
+      "record_id": "bridge_v3_27aab74959cfe562",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory",
+        "introduced_unprompted_world_entities:摩拉,杏仁豆腐,璃月"
+      ],
+      "record_id": "bridge_v3_2ad00e6e6cd93e13",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory"
+      ],
+      "record_id": "bridge_v3_31af4d657307ae2b",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:摩拉"
+      ],
+      "record_id": "bridge_v3_34e8729cb51065c2",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:摩拉"
+      ],
+      "record_id": "bridge_v3_3dffd589838cc17b",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory"
+      ],
+      "record_id": "bridge_v3_416409a05cd6f6c0",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:摩拉"
+      ],
+      "record_id": "bridge_v3_47376a054ef466b3",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:摩拉"
+      ],
+      "record_id": "bridge_v3_4b9d164322b619d6",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_data_access_or_external_fact"
+      ],
+      "record_id": "bridge_v3_4c2286ed3276c717",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory"
+      ],
+      "record_id": "bridge_v3_60660630316b9cd9",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:摩拉"
+      ],
+      "record_id": "bridge_v3_60f11d23c551afd2",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:摩拉"
+      ],
+      "record_id": "bridge_v3_61dcc7556cdde3db",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:蒙德"
+      ],
+      "record_id": "bridge_v3_662813c4ba696913",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_memory_or_shared_history"
+      ],
+      "record_id": "bridge_v3_6d723e66dbc22334",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory",
+        "introduced_unprompted_world_entities:摩拉"
+      ],
+      "record_id": "bridge_v3_727f31ed15faade2",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_data_access_or_external_fact"
+      ],
+      "record_id": "bridge_v3_762b2ae23dfc6fc8",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory"
+      ],
+      "record_id": "bridge_v3_7c501bcb9aa13d12",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory"
+      ],
+      "record_id": "bridge_v3_80c704b94206ac2c",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:摩拉"
+      ],
+      "record_id": "bridge_v3_855e765543398499",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory"
+      ],
+      "record_id": "bridge_v3_895d1b9d42eafcc3",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory"
+      ],
+      "record_id": "bridge_v3_8af28ff969ac805d",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:摩拉"
+      ],
+      "record_id": "bridge_v3_8bfca4d3364bfd55",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory"
+      ],
+      "record_id": "bridge_v3_8c6a1b56042f7ea9",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory"
+      ],
+      "record_id": "bridge_v3_8d97b87faf38bb6c",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory"
+      ],
+      "record_id": "bridge_v3_9802f3174a435e45",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory"
+      ],
+      "record_id": "bridge_v3_9abc2417bbb470a0",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory"
+      ],
+      "record_id": "bridge_v3_d4734f79f6ce0b34",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:摩拉"
+      ],
+      "record_id": "bridge_v3_eeb7d3b9eb4dd148",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:摩拉"
+      ],
+      "record_id": "bridge_v3_fcf609be58f0a214",
+      "split": "train"
+    },
+    {
+      "reasons": [
+        "unsupported_memory_or_shared_history"
+      ],
+      "record_id": "bridge_v3_09115686867b590c",
+      "split": "validation"
+    },
+    {
+      "reasons": [
+        "unsupported_memory_or_shared_history"
+      ],
+      "record_id": "bridge_v3_4c073a223ac3cb6c",
+      "split": "validation"
+    },
+    {
+      "reasons": [
+        "unsupported_memory_or_shared_history"
+      ],
+      "record_id": "bridge_v3_64b118b3b9d512ec",
+      "split": "validation"
+    },
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:摩拉"
+      ],
+      "record_id": "bridge_v3_751b9336706d6f8d",
+      "split": "validation"
+    },
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:蒙德"
+      ],
+      "record_id": "bridge_v3_bd11fb7b9d447d5c",
+      "split": "validation"
+    },
+    {
+      "reasons": [
+        "unsupported_memory_or_shared_history"
+      ],
+      "record_id": "bridge_v3_c27acbeddbdb7db3",
+      "split": "validation"
+    },
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:摩拉"
+      ],
+      "record_id": "bridge_v3_cae219ff12d3ef2b",
+      "split": "validation"
+    },
+    {
+      "reasons": [
+        "unsupported_memory_or_shared_history"
+      ],
+      "record_id": "bridge_v3_cbf4265ccbe3dfcd",
+      "split": "validation"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory"
+      ],
+      "record_id": "bridge_v3_dc1699fdbd8e7fb4",
+      "split": "validation"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory"
+      ],
+      "record_id": "bridge_v3_e28555160456a3de",
+      "split": "validation"
+    },
+    {
+      "reasons": [
+        "unsupported_memory_or_shared_history"
+      ],
+      "record_id": "bridge_v3_e91514fa62636d38",
+      "split": "validation"
+    },
+    {
+      "reasons": [
+        "unsupported_memory_or_shared_history"
+      ],
+      "record_id": "bridge_v3_f1f5ab5389a72192",
+      "split": "validation"
+    },
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:史莱姆"
+      ],
+      "record_id": "bridge_v3_10ddf5fc9505a98f",
+      "split": "test"
+    },
+    {
+      "reasons": [
+        "unsupported_memory_or_shared_history"
+      ],
+      "record_id": "bridge_v3_167cdf80b21bc13a",
+      "split": "test"
+    },
+    {
+      "reasons": [
+        "unsupported_data_access_or_external_fact"
+      ],
+      "record_id": "bridge_v3_3098b964a33b3e83",
+      "split": "test"
+    },
+    {
+      "reasons": [
+        "unsupported_data_access_or_external_fact"
+      ],
+      "record_id": "bridge_v3_5d93853cdbf88745",
+      "split": "test"
+    },
+    {
+      "reasons": [
+        "unsupported_data_access_or_external_fact"
+      ],
+      "record_id": "bridge_v3_89b27f6f31aca3e7",
+      "split": "test"
+    },
+    {
+      "reasons": [
+        "introduced_unprompted_world_entities:杏仁豆腐"
+      ],
+      "record_id": "bridge_v3_9e67412d9e207e31",
+      "split": "test"
+    },
+    {
+      "reasons": [
+        "unsupported_physical_action_or_inventory",
+        "introduced_unprompted_world_entities:丘丘人,史莱姆"
+      ],
+      "record_id": "bridge_v3_9ff880b26bab2f48",
+      "split": "test"
+    },
+    {
+      "reasons": [
+        "unsupported_data_access_or_external_fact"
+      ],
+      "record_id": "bridge_v3_acbab44d83c63e7a",
+      "split": "test"
+    },
+    {
+      "reasons": [
+        "unsupported_data_access_or_external_fact"
+      ],
+      "record_id": "bridge_v3_d86332c065888656",
+      "split": "test"
+    }
+  ],
+  "input_record_count": 1934,
+  "leakage_check": {
+    "exact_content_hash_overlaps": {
+      "train__test": [],
+      "train__validation": [],
+      "validation__test": []
+    },
+    "passed": true,
+    "source_id_overlaps": {
+      "train__test": [],
+      "train__validation": [],
+      "validation__test": []
+    }
+  },
+  "output_record_count": 1878,
+  "reason_counts": {
+    "introduced_unprompted_world_entities": 22,
+    "unsupported_data_access_or_external_fact": 7,
+    "unsupported_memory_or_shared_history": 11,
+    "unsupported_physical_action_or_inventory": 20
+  },
+  "schema_version": "1.0",
+  "split_record_counts": {
+    "test": 313,
+    "train": 1303,
+    "validation": 262
+  }
+}

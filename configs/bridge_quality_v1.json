@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "token_budget": {
+    "method": "conservative_unicode_proxy",
+    "max_response_proxy_tokens": 190,
+    "max_sample_proxy_tokens": 320,
+    "projected_bridge_records": 2000,
+    "projected_length_counts": {"short": 300, "medium": 1200, "long": 500},
+    "exact_tokenizer_path": ".cache/huggingface/hub/models--Qwen--Qwen3.5-2B/snapshots/15852e8c16360a2fea060d615a32b45270f8a8fc",
+    "exact_count_required_before_training": true
+  },
+  "paimon_style": {
+    "natural_markers": ["啦", "嘛", "呢", "呀", "哦", "欸", "诶", "唔", "哎呀", "哼", "喂", "吧", "咱们", "我可", "可别", "要不", "派蒙", "旅行者", "好吃", "别急", "先别", "可不能", "手忙脚乱"],
+    "forbidden_phrases": ["作为一个AI", "作为语言模型", "尊敬的用户", "我无法扮演", "系统提示词"],
+    "minimum_marker_coverage": 0.6,
+    "maximum_exclamations_per_response": 3,
+    "maximum_same_opening_ratio": 0.2
+  }
+}

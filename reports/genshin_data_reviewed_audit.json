@@ -1,0 +1,218 @@
+{
+  "business_outputs_written": true,
+  "exact_content_overlap_counts": {
+    "train__test": 0,
+    "train__validation": 0,
+    "validation__test": 0
+  },
+  "format_error_count": 0,
+  "format_errors": [],
+  "input_dir": "data/processed/genshin_data_reviewed",
+  "length_mix": {
+    "metric": "response_characters",
+    "passed": true,
+    "splits": {
+      "test": {
+        "long": {
+          "allowed_ratio": [
+            0.08,
+            0.2
+          ],
+          "count": 212,
+          "passed": true,
+          "ratio": 0.12604
+        },
+        "medium": {
+          "allowed_ratio": [
+            0.6,
+            0.78
+          ],
+          "count": 1186,
+          "passed": true,
+          "ratio": 0.705113
+        },
+        "short": {
+          "allowed_ratio": [
+            0.12,
+            0.25
+          ],
+          "count": 284,
+          "passed": true,
+          "ratio": 0.168847
+        }
+      },
+      "train": {
+        "long": {
+          "allowed_ratio": [
+            0.08,
+            0.2
+          ],
+          "count": 1745,
+          "passed": true,
+          "ratio": 0.124509
+        },
+        "medium": {
+          "allowed_ratio": [
+            0.6,
+            0.78
+          ],
+          "count": 9752,
+          "passed": true,
+          "ratio": 0.695826
+        },
+        "short": {
+          "allowed_ratio": [
+            0.12,
+            0.25
+          ],
+          "count": 2518,
+          "passed": true,
+          "ratio": 0.179665
+        }
+      },
+      "validation": {
+        "long": {
+          "allowed_ratio": [
+            0.08,
+            0.2
+          ],
+          "count": 196,
+          "passed": true,
+          "ratio": 0.108768
+        },
+        "medium": {
+          "allowed_ratio": [
+            0.6,
+            0.78
+          ],
+          "count": 1284,
+          "passed": true,
+          "ratio": 0.712542
+        },
+        "short": {
+          "allowed_ratio": [
+            0.12,
+            0.25
+          ],
+          "count": 322,
+          "passed": true,
+          "ratio": 0.17869
+        }
+      }
+    },
+    "strategy": "preserve_natural_distribution_with_drift_guard"
+  },
+  "passed": true,
+  "review_sample_count": 200,
+  "schema_version": "1.0",
+  "source_id_overlap_counts": {
+    "train__test": 0,
+    "train__validation": 0,
+    "validation__test": 0
+  },
+  "split_stats": {
+    "test": {
+      "file_bytes": 2278446,
+      "instruction_length": {
+        "max": 65,
+        "min": 2,
+        "p50": 18,
+        "p95": 46,
+        "p99": 55,
+        "total_characters": 35757
+      },
+      "messages_length": {
+        "max": 421,
+        "min": 56,
+        "p50": 97,
+        "p95": 146,
+        "p99": 189,
+        "total_characters": 170918
+      },
+      "record_count": 1682,
+      "response_length": {
+        "max": 353,
+        "min": 2,
+        "p50": 21,
+        "p95": 75,
+        "p99": 129,
+        "total_characters": 47697
+      },
+      "source_count": 416
+    },
+    "train": {
+      "file_bytes": 18960485,
+      "instruction_length": {
+        "max": 91,
+        "min": 2,
+        "p50": 17,
+        "p95": 48,
+        "p99": 56,
+        "total_characters": 296323
+      },
+      "messages_length": {
+        "max": 404,
+        "min": 56,
+        "p50": 96,
+        "p95": 149,
+        "p99": 197,
+        "total_characters": 1418744
+      },
+      "record_count": 14015,
+      "response_length": {
+        "max": 346,
+        "min": 2,
+        "p50": 21,
+        "p95": 74,
+        "p99": 128,
+        "total_characters": 393641
+      },
+      "source_count": 3339
+    },
+    "validation": {
+      "file_bytes": 2434275,
+      "instruction_length": {
+        "max": 77,
+        "min": 2,
+        "p50": 18,
+        "p95": 48,
+        "p99": 56,
+        "total_characters": 38679
+      },
+      "messages_length": {
+        "max": 265,
+        "min": 58,
+        "p50": 97,
+        "p95": 145,
+        "p99": 171,
+        "total_characters": 180193
+      },
+      "record_count": 1802,
+      "response_length": {
+        "max": 177,
+        "min": 2,
+        "p50": 20,
+        "p95": 68,
+        "p99": 99,
+        "total_characters": 47810
+      },
+      "source_count": 417
+    }
+  },
+  "token_count": null,
+  "token_count_note": "未下载或调用 tokenizer；训练前可用固定模型 tokenizer 离线补充精确 token 统计。",
+  "total_record_count": 17499,
+  "training_scale_estimate": {
+    "effective_batch_size": 8,
+    "epochs": 2.0,
+    "estimated_scheduled_evaluations": 7,
+    "estimated_total_optimizer_steps": 3504,
+    "estimated_validation_record_passes": 12614,
+    "eval_steps": 500,
+    "note": "仅为基于记录数的离线估算，不包含模板 token 数、吞吐和实际墙钟时间。",
+    "optimizer_steps_per_epoch": 1752,
+    "train_records_per_epoch": 14015,
+    "validation_records_per_evaluation": 1802
+  },
+  "unique_record_id_count": 17499
+}

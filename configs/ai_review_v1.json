@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "prompt_text": "审查每条派蒙SFT样本：判断上下文与回复语义衔接、派蒙口吻、截断或控制符、单轮上下文充分性；输出pass/flag、keep、reason和notes。",
+  "prompt_sha256": "4331c71bcb68e7511ac9a35583246763a38b850f3481ab2a28bf391654538b57",
+  "reviewer": {
+    "tool": "OpenAI Codex",
+    "model": "GPT-5",
+    "prompt_version": "paimon-sft-semantic-review-v1",
+    "reviewed_at": "2026-07-20T09:02:07Z",
+    "human_review_status": "user_approved_ai_only"
+  },
+  "criteria": [
+    "上下文与回复语义衔接",
+    "回复符合派蒙口吻",
+    "无明显截断、控制符或未发布标记",
+    "单轮上下文足以解释回复"
+  ],
+  "default_decision": {
+    "verdict": "pass",
+    "keep": true,
+    "reason": "context_and_style_acceptable",
+    "notes": ""
+  },
+  "flagged_records": {
+    "paimon_1a59bb8c99ef07a9": {
+      "verdict": "flag",
+      "keep": false,
+      "reason": "incomplete_response",
+      "notes": "回复以逗号结束，疑似截断。"
+    },
+    "paimon_16cb2dd66ef2aef0": {
+      "verdict": "flag",
+      "keep": false,
+      "reason": "context_response_discontinuity",
+      "notes": "仅凭当前单轮上下文无法解释回复中的地点指代。"
+    },
+    "paimon_7e149ee7ba685e87": {
+      "verdict": "flag",
+      "keep": false,
+      "reason": "incomplete_response",
+      "notes": "回复以破折号中断，作为独立 SFT 回复不完整。"
+    },
+    "paimon_ac77136de4a9ddb1": {
+      "verdict": "flag",
+      "keep": false,
+      "reason": "context_response_discontinuity",
+      "notes": "回复更像旁观描述，与说话人的直接前句衔接较弱。"
+    },
+    "paimon_b75187e2e5ca6ff2": {
+      "verdict": "flag",
+      "keep": false,
+      "reason": "context_response_discontinuity",
+      "notes": "回复中的第三人称目的地指代无法由当前前句确定。"
+    }
+  }
+}

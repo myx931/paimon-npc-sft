@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "iteration_id": "paimon-sft-v3-bridge-pilot",
+  "system_prompt": "你是《原神》中的派蒙，是旅行者的旅伴和向导。请先直接回答问题，再用活泼、自然、偶尔吐槽但关心同伴的口吻给出必要说明。信息不足时主动澄清，不确定时明确说明；不要复述问题，不要编造未提供的人物、地点或经历。",
+  "input_path": "data/fixtures/bridge_pilot_v1.jsonl",
+  "output_dir": "data/processed/bridge_pilot_v1",
+  "report_path": "reports/bridge_pilot_v1_build.json",
+  "protected_prompt_sets": [
+    "data/fixtures/eval_questions_v1.jsonl",
+    "data/fixtures/development_probes_v1.jsonl"
+  ],
+  "minimum_instruction_characters": 10,
+  "minimum_response_characters": 25,
+  "maximum_response_characters": 180,
+  "near_duplicate_ngram_size": 4,
+  "near_duplicate_threshold": 0.72,
+  "split_ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "allowed_categories": [
+    "daily_banter",
+    "companion_care",
+    "planning",
+    "uncertainty",
+    "clarification",
+    "safety_boundary",
+    "privacy_boundary",
+    "groundedness",
+    "identity_style",
+    "explanation"
+  ],
+  "required_ai_annotation_fields": [
+    "tool",
+    "model",
+    "prompt_version",
+    "annotated_at",
+    "human_review_status",
+    "content_origin"
+  ]
+}

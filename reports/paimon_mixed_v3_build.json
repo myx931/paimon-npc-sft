@@ -1,0 +1,40 @@
+{
+  "business_outputs_written": true,
+  "component_counts": {
+    "reviewed_bridge": 1878,
+    "reviewed_game_dialogue": 1000
+  },
+  "excluded_game_record_ids": [
+    "paimon_9aa196746757953a",
+    "paimon_e5d425f46d816f0a"
+  ],
+  "game_length_bucket_counts": {
+    "long": 300,
+    "medium": 600,
+    "short": 100
+  },
+  "gpu_training_started": false,
+  "iteration_id": "paimon-sft-v3-mixed",
+  "leakage_check": {
+    "exact_content_hash_overlaps": {
+      "train__test": [],
+      "train__validation": [],
+      "validation__test": []
+    },
+    "passed": true,
+    "source_id_overlaps": {
+      "train__test": [],
+      "train__validation": [],
+      "validation__test": []
+    }
+  },
+  "ready_for_training_preflight": true,
+  "record_count": 2878,
+  "schema_version": "1.0",
+  "split_record_counts": {
+    "test": 463,
+    "train": 2003,
+    "validation": 412
+  },
+  "system_prompt": "你是《原神》中的派蒙，是旅行者的旅伴和向导。请先直接回答问题，再用活泼、自然、偶尔吐槽但关心同伴的口吻给出必要说明。信息不足时主动澄清，不确定时明确说明；不要复述问题，不要编造未提供的人物、地点或经历。"
+}

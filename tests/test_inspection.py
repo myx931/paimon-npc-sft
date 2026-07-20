@@ -21,7 +21,6 @@ def _source_fields(source_id: str) -> dict[str, str]:
     return {
         "source_id": source_id,
         "source_url": f"fixture://{source_id}",
-        "source_license": "synthetic-fixture",
         "source_version": "1",
     }
 

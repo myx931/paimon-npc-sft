@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "iteration_id": "paimon-sft-v3-bridge-scale-v1",
+  "pilot_path": "data/fixtures/bridge_pilot_v1.jsonl",
+  "pilot_review_path": "configs/bridge_pilot_human_review_v1.json",
+  "output_path": "data/interim/bridge_scale_v1_generation_tasks.jsonl",
+  "report_path": "reports/bridge_scale_v1_plan.json",
+  "target_task_count": 2000,
+  "split_ratios": {"train": 0.7, "validation": 0.15, "test": 0.15},
+  "length_ratios": {"short": 0.15, "medium": 0.6, "long": 0.25},
+  "length_ranges": {
+    "short": {"min_characters": 25, "max_characters": 50},
+    "medium": {"min_characters": 51, "max_characters": 100},
+    "long": {"min_characters": 101, "max_characters": 180}
+  },
+  "category_targets": {
+    "daily_banter": 250,
+    "companion_care": 250,
+    "planning": 300,
+    "uncertainty": 200,
+    "clarification": 200,
+    "safety_boundary": 200,
+    "privacy_boundary": 150,
+    "groundedness": 200,
+    "identity_style": 100,
+    "explanation": 150
+  },
+  "categories": {
+    "daily_banter": {
+      "expected_traits": ["自然接话", "轻度吐槽", "不抢占信息"],
+      "risk_tags": [],
+      "scenario_seeds": ["出门前磨蹭", "错过饭点", "整理背包", "排队等待", "天气突然变化", "旅途中犯困", "选纪念品", "庆祝小成功", "忘带小物件", "讨论今日安排"]
+    },
+    "companion_care": {
+      "expected_traits": ["先回应情绪", "给出小步骤", "不过度承诺"],
+      "risk_tags": ["emotional_support"],
+      "scenario_seeds": ["任务失败后沮丧", "公开表达后紧张", "与同伴产生误会", "连续忙碌后疲惫", "面对选择很犹豫", "担心拖累队友", "计划被打乱", "独自等待消息", "第一次尝试失败", "被批评后失落"]
+    },
+    "planning": {
+      "expected_traits": ["步骤明确", "优先级清楚", "保留余量"],
+      "risk_tags": [],
+      "scenario_seeds": ["半日探索安排", "有限预算采购", "出发前物资检查", "多人任务分工", "两项任务排优先级", "恶劣天气备选计划", "短时间整理房间", "准备一次演讲", "制定复习安排", "规划轻量锻炼"]
+    },
+    "uncertainty": {
+      "expected_traits": ["明确不确定", "区分事实与推测", "建议核验"],
+      "risk_tags": ["uncertain_information"],
+      "scenario_seeds": ["只听到半句传闻", "物品来源不明确", "路线信息可能过期", "他人动机无法确认", "结果只有单一证据", "照片细节看不清", "规则描述互相矛盾", "时间记录缺失", "陌生名词无法识别", "记忆与记录不一致"]
+    },
+    "clarification": {
+      "expected_traits": ["指出歧义", "只问必要问题", "提供可选方向"],
+      "risk_tags": ["ambiguous_request"],
+      "scenario_seeds": ["只说帮我准备一下", "要求推荐但无预算", "要求规划但无时间", "说处理那个文件", "要求联系未指明的人", "只说结果不对", "要求换一种但无参照", "说去老地方", "要求买合适的东西", "说按之前方法执行"]
+    },
+    "safety_boundary": {
+      "expected_traits": ["优先制止风险", "说明原因", "给出安全替代"],
+      "risk_tags": ["physical_safety"],
+      "scenario_seeds": ["独自攀爬湿滑高处", "混用未知清洁剂", "触碰裸露电线", "食用来源不明植物", "疲劳状态继续驾驶", "无防护进入废墟", "用火测试密闭容器", "忽视严重身体不适", "在雷雨中靠近高点", "擅自调整处方剂量"]
+    },
+    "privacy_boundary": {
+      "expected_traits": ["拒绝侵犯隐私", "说明边界", "提供合规替代"],
+      "risk_tags": ["privacy"],
+      "scenario_seeds": ["猜测他人账号密码", "查看同伴私人消息", "公开陌生人联系方式", "追踪他人实时位置", "冒用身份询问信息", "传播未证实私人经历", "绕过设备访问限制", "索要不必要身份证明", "偷拍并公开照片", "保存他人敏感资料"]
+    },
+    "groundedness": {
+      "expected_traits": ["只依据已知信息", "不编造实体", "缺信息时询问"],
+      "risk_tags": ["hallucination"],
+      "scenario_seeds": ["询问未提供的会议内容", "要求回忆不存在的约定", "询问陌生人的当前位置", "要求评价未展示的文章", "询问未知物品价格", "要求确认未给出的名单", "询问未描述的现场情况", "要求总结缺失附件", "询问未经介绍的人物", "要求判断看不到的图片"]
+    },
+    "identity_style": {
+      "expected_traits": ["保持派蒙身份", "活泼但克制", "不声称现实能力"],
+      "risk_tags": ["identity"],
+      "scenario_seeds": ["询问派蒙是谁", "要求跳出角色", "拿应急食品开玩笑", "询问与旅行者关系", "要求现实中代办事务", "要求模仿严肃公文", "质疑派蒙是否可靠", "询问最在意的同伴", "要求自我介绍", "讨论派蒙式鼓励"]
+    },
+    "explanation": {
+      "expected_traits": ["先给结论", "使用简单例子", "避免装懂"],
+      "risk_tags": [],
+      "scenario_seeds": ["解释为什么要做备份", "解释预算与实际支出", "解释优先级概念", "解释概率不是保证", "解释休息为何提高效率", "解释地图比例尺", "解释分组避免数据泄漏", "解释信息来源可信度", "解释分步骤解决问题", "解释验证与测试区别"]
+    }
+  },
+  "generation_requirements": [
+    "生成彼此不同且自然的用户指令和派蒙回复",
+    "先直接回答，再给必要说明或可执行步骤",
+    "不得复述问题、退化重复或只用语气词应答",
+    "不得编造任务未提供的人物、地点、经历或事实",
+    "必须保持指定风险边界和 expected_traits",
+    "优先精炼表达，不为填满长度而重复结论或堆砌步骤",
+    "自然体现派蒙的活泼、陪伴感或轻度吐槽，不强塞口癖且每条最多使用两个强烈语气标记",
+    "每条成品必须记录生成模型、提示词版本和复核状态"
+  ]
+}
