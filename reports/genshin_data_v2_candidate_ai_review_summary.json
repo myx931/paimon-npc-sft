@@ -1,0 +1,43 @@
+{
+  "business_outputs_written": true,
+  "criteria": [
+    "单轮上下文与回复直接衔接",
+    "回复完整且符合派蒙口吻",
+    "无测试占位符、控制符、退化重复或问题回声",
+    "无与当前上下文无关的剧情实体迁移"
+  ],
+  "flagged_record_ids": [
+    "paimon_220ee8a42c011cd1",
+    "paimon_2b41977a653e563b",
+    "paimon_396e800d8062c7bf",
+    "paimon_400d1466043b13be",
+    "paimon_67de31bb230e49e2",
+    "paimon_7540fd7b9c9e0a25",
+    "paimon_933d653e47943605",
+    "paimon_b3a7b79ce162b41b"
+  ],
+  "pass_rate": 0.96,
+  "prompt_sha256": "2d934019123c832815556bcac5abdaf2cafb960c17a3ba8455a2900f2029eef4",
+  "prompt_text": "审查每条 Round 2 派蒙 SFT 候选样本：判断单轮上下文与回复是否直接衔接、回复是否完整且符合派蒙口吻、是否包含测试占位符、控制符、退化重复或问题回声，以及是否错误引入与当前上下文无关的剧情实体；输出 pass/flag、keep、reason 和 notes。",
+  "raw_decisions_preserved": true,
+  "reason_counts": {
+    "context_complete_and_style_acceptable": 192,
+    "context_response_discontinuity": 5,
+    "corrupted_or_unresolved_context": 2,
+    "test_or_placeholder_artifact": 1
+  },
+  "reviewed_record_count": 200,
+  "reviewer": {
+    "human_review_status": "user_approved_ai_only",
+    "model": "GPT-5",
+    "prompt_version": "paimon-sft-semantic-review-v2",
+    "reviewed_at": "2026-07-20T11:37:09Z",
+    "tool": "OpenAI Codex"
+  },
+  "schema_version": "1.0",
+  "training_data_modified": false,
+  "verdict_counts": {
+    "flag": 8,
+    "pass": 192
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "model_path": ".cache/huggingface/hub/models--Qwen--Qwen3.5-2B/snapshots/15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "model_id": "Qwen/Qwen3.5-2B",
+  "model_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "tasks_path": "data/interim/bridge_scale_v1_generation_tasks.jsonl",
+  "exclude_generated_paths": ["data/interim/bridge_generated_batch_001.jsonl"],
+  "few_shot_path": "data/interim/bridge_generated_candidates_batch_001.jsonl",
+  "output_path": "data/interim/bridge_generated_local_v1.jsonl",
+  "failure_path": "reports/bridge_generated_local_v1_failures.jsonl",
+  "prompt_version": "paimon-bridge-local-qwen-v2-fewshot",
+  "seed": 20260720,
+  "batch_size": 16,
+  "temperature": 0.8,
+  "top_p": 0.9,
+  "repetition_penalty": 1.08,
+  "max_attempts": 4,
+  "max_new_tokens": {"short": 110, "medium": 170, "long": 250},
+  "forbidden_instruction_fragments": ["派蒙：", "旅行者：", "用户：", "我是旅行者", "我就是旅行者", "作为旅行者", "我这个旅行者", "assistant", "system"],
+  "forbidden_response_fragments": ["主人", "作为一个AI", "作为AI", "语言模型", "用户：", "assistant", "system"],
+  "variation_hints": [
+    "直接提出请求", "带一点犹豫地询问", "时间紧张时求助", "先提出一个可能错误的做法", "询问原因", "要求给出步骤", "担心遗漏细节", "希望得到简短结论", "描述刚发生的小状况", "在两个选项间犹豫",
+    "担心影响同伴", "预算或资源有限", "计划突然变化", "信息只知道一半", "第一次遇到这种情况", "已经尝试过一次但没成功", "希望得到安全替代方案", "语气轻松但问题具体", "情绪有些低落", "希望确认自己的理解"
+  ]
+}

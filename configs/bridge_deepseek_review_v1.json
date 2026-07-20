@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "api_key_env": "DEEPSEEK_API_KEY",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-v4-pro",
+  "thinking": "disabled",
+  "input_path": "data/interim/bridge_generated_candidates_v2.jsonl",
+  "output_path": "reports/bridge_deepseek_review_v1.jsonl",
+  "failure_path": "reports/bridge_deepseek_review_v1_failures.jsonl",
+  "usage_report_path": "reports/bridge_deepseek_review_usage_v1.json",
+  "prompt_version": "paimon-bridge-semantic-review-v2-adversarial",
+  "reviewed_at": "2026-07-20T00:00:00Z",
+  "batch_size": 10,
+  "concurrency": 16,
+  "max_attempts": 3,
+  "max_tokens_per_request": 3200,
+  "temperature": 0.1,
+  "top_p": 0.8,
+  "max_cost_usd": 0.6,
+  "pricing_usd_per_million_tokens": {
+    "input_cache_miss": 0.435,
+    "output": 0.87,
+    "source": "https://api-docs.deepseek.com/quick_start/pricing",
+    "checked_at": "2026-07-20"
+  },
+  "length_ranges": {
+    "short": {"min": 25, "max": 50},
+    "medium": {"min": 51, "max": 100},
+    "long": {"min": 101, "max": 180}
+  }
+}

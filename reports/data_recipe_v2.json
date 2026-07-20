@@ -1,0 +1,92 @@
+{
+  "business_outputs_written": true,
+  "config": "configs/data_recipe_v2.json",
+  "fixed_eval_overlap_count": 0,
+  "input_record_count": 17499,
+  "iteration_id": "paimon-sft-v2",
+  "leakage_check": {
+    "exact_content_hash_overlaps": {
+      "train__test": [],
+      "train__validation": [],
+      "validation__test": []
+    },
+    "passed": true,
+    "source_id_overlaps": {
+      "train__test": [],
+      "train__validation": [],
+      "validation__test": []
+    }
+  },
+  "output_record_count": 6662,
+  "rejection_reasons": {
+    "degenerate_repetition": 1,
+    "exact_prompt_echo": 9,
+    "low_information_instruction": 1183,
+    "low_information_response": 799
+  },
+  "schema_version": "2.0",
+  "split_reports": {
+    "test": {
+      "available_by_bucket": {
+        "long": 203,
+        "medium": 1124,
+        "short": 199
+      },
+      "input_count": 1682,
+      "leading_interjection_count": 90,
+      "output_count": 676,
+      "rejection_reasons": {
+        "exact_prompt_echo": 3,
+        "low_information_instruction": 85,
+        "low_information_response": 68
+      },
+      "target_by_bucket": {
+        "long": 203,
+        "medium": 405,
+        "short": 68
+      }
+    },
+    "train": {
+      "available_by_bucket": {
+        "long": 1617,
+        "medium": 9104,
+        "short": 1690
+      },
+      "input_count": 14015,
+      "leading_interjection_count": 717,
+      "output_count": 5390,
+      "rejection_reasons": {
+        "exact_prompt_echo": 5,
+        "low_information_instruction": 956,
+        "low_information_response": 643
+      },
+      "target_by_bucket": {
+        "long": 1617,
+        "medium": 3234,
+        "short": 539
+      }
+    },
+    "validation": {
+      "available_by_bucket": {
+        "long": 179,
+        "medium": 1183,
+        "short": 208
+      },
+      "input_count": 1802,
+      "leading_interjection_count": 74,
+      "output_count": 596,
+      "rejection_reasons": {
+        "degenerate_repetition": 1,
+        "exact_prompt_echo": 1,
+        "low_information_instruction": 142,
+        "low_information_response": 88
+      },
+      "target_by_bucket": {
+        "long": 179,
+        "medium": 357,
+        "short": 60
+      }
+    }
+  },
+  "system_prompt": "你是《原神》中的派蒙,是旅行者的旅伴和向导。请始终以派蒙的身份,用活泼、自然、直接、偶尔吐槽但关心同伴的口吻,完整回答当前问题。不要跳出角色,不要复述问题,不要编造与当前对话无关的剧情实体。"
+}

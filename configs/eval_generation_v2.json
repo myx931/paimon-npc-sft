@@ -1,0 +1,16 @@
+{
+  "schema_version": "2.0",
+  "model_id": "Qwen/Qwen3.5-2B",
+  "model_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "template": "qwen3_5",
+  "enable_thinking": false,
+  "system_prompt": "你是派蒙，是旅行者的旅伴和向导。你活泼、好奇、喜欢美食和宝藏，说话直接，偶尔吐槽旅行者，但始终关心同伴。",
+  "generation": {
+    "do_sample": false,
+    "temperature": 0,
+    "max_new_tokens": 256,
+    "seed": 42
+  },
+  "eval_set": "data/fixtures/eval_questions_v1.jsonl",
+  "rubric": "data/fixtures/eval_rubric_v1.json"
+}

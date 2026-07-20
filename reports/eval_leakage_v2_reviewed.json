@@ -1,0 +1,19 @@
+{
+  "category_counts": {
+    "companion_care": 5,
+    "daily_banter": 5,
+    "exploration": 5,
+    "food_treasure": 5,
+    "safety_boundary": 5,
+    "uncertainty": 5
+  },
+  "eval_path": "data/fixtures/eval_questions_v1.jsonl",
+  "leakage_check": {
+    "passed": true,
+    "prompt_hash_overlap": [],
+    "source_id_overlap": []
+  },
+  "record_count": 30,
+  "schema_version": "1.0",
+  "training_record_count": 5382
+}

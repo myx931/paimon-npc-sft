@@ -1,0 +1,18 @@
+{
+  "accepted": 9,
+  "completion_tokens": 1891,
+  "cumulative_completion_tokens": 747833,
+  "cumulative_prompt_tokens": 2749249,
+  "cumulative_total_tokens": 3497082,
+  "elapsed_seconds": 9.3,
+  "estimated_cost_usd_cache_miss_upper_bound": 1.846538,
+  "existing": 1991,
+  "failed": 0,
+  "failed_task_ids": [],
+  "max_cost_usd": 2.0,
+  "model": "deepseek-v4-pro",
+  "prompt_tokens": 6132,
+  "requested": 9,
+  "thinking": "disabled",
+  "total_tokens": 8023
+}

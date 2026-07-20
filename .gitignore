@@ -5,6 +5,7 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.cache/
 .coverage
 htmlcov/
 build/
@@ -22,6 +23,7 @@ venv/
 .idea/
 .vscode/
 .DS_Store
+**/.ipynb_checkpoints/
 
 # Data: keep directory placeholders only
 data/raw/*
@@ -34,6 +36,7 @@ data/processed/*
 # Local runtime artifacts
 outputs/*
 !outputs/.gitkeep
+reports/quarantine/
 *.log
 
 # Model/checkpoint artifacts

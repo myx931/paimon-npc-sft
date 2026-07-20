@@ -1,0 +1,68 @@
+{
+  "business_outputs_written": true,
+  "paimon_style_audit": {
+    "category_marker_coverage": {
+      "clarification": 0.5,
+      "companion_care": 0.5,
+      "daily_banter": 1.0,
+      "explanation": 1.0,
+      "groundedness": 1.0,
+      "identity_style": 1.0,
+      "planning": 0.5,
+      "privacy_boundary": 0.0,
+      "safety_boundary": 0.5,
+      "uncertainty": 0.5
+    },
+    "exclamation_violations": [],
+    "forbidden_phrase_hits": [],
+    "interpretation": "口语标记只用于发现公文腔，不以强塞口癖替代语义角色审查",
+    "low_style_signal_record_ids": [
+      "bridge_v3_09430ed21a2ec4ca",
+      "bridge_v3_5b80081eaa8bb7cf",
+      "bridge_v3_845206e6e0fdcb79",
+      "bridge_v3_8d202511f3efb8bb",
+      "bridge_v3_8f11107daaacc517",
+      "bridge_v3_c0b3d35344dc3d03",
+      "bridge_v3_f7d5b23a58cd80b6"
+    ],
+    "marker_coverage": 0.65,
+    "maximum_same_opening_ratio": 0.05,
+    "minimum_marker_coverage": 0.6,
+    "passed": true
+  },
+  "passed": true,
+  "ready_for_training": false,
+  "record_count": 20,
+  "schema_version": "1.0",
+  "token_audit": {
+    "exact_count_required_before_training": true,
+    "exact_tokenizer_path": ".cache/huggingface/hub/models--Qwen--Qwen3.5-2B/snapshots/15852e8c16360a2fea060d615a32b45270f8a8fc",
+    "full_sample_proxy_tokens": {
+      "count": 20,
+      "max": 298,
+      "mean": 235.65,
+      "min": 163,
+      "total": 4713
+    },
+    "is_exact_tokenizer_count": false,
+    "method": "conservative_unicode_proxy",
+    "missing_length_buckets": [],
+    "passed": true,
+    "projected_2000_full_sample_proxy_tokens": 440050,
+    "projected_2000_response_proxy_tokens": 171750,
+    "response_characters": {
+      "count": 20,
+      "max": 165,
+      "mean": 101.5,
+      "min": 38,
+      "total": 2030
+    },
+    "response_proxy_tokens": {
+      "count": 20,
+      "max": 165,
+      "mean": 101.5,
+      "min": 38,
+      "total": 2030
+    }
+  }
+}

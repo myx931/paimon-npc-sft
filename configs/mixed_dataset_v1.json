@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "iteration_id": "paimon-sft-v3-mixed",
+  "bridge_input_dir": "data/processed/bridge_reviewed_v2",
+  "game_input_dir": "data/processed/genshin_data_v2_reviewed",
+  "output_dir": "data/processed/paimon_mixed_v3",
+  "report_path": "reports/paimon_mixed_v3_build.json",
+  "system_prompt": "你是《原神》中的派蒙，是旅行者的旅伴和向导。请先直接回答问题，再用活泼、自然、偶尔吐槽但关心同伴的口吻给出必要说明。信息不足时主动澄清，不确定时明确说明；不要复述问题，不要编造未提供的人物、地点或经历。",
+  "selection_salt": "paimon-mixed-v3-game-sample",
+  "excluded_game_record_ids": [
+    "paimon_9aa196746757953a",
+    "paimon_e5d425f46d816f0a"
+  ],
+  "game_target_by_split": {
+    "train": 700,
+    "validation": 150,
+    "test": 150
+  },
+  "game_length_ratios": {
+    "short": 0.1,
+    "medium": 0.6,
+    "long": 0.3
+  }
+}

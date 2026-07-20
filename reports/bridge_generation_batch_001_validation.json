@@ -1,0 +1,44 @@
+{
+  "batch_input_count": 20,
+  "business_outputs_written": true,
+  "candidate_output_count": 20,
+  "category_counts": {
+    "clarification": 2,
+    "companion_care": 2,
+    "daily_banter": 2,
+    "explanation": 2,
+    "groundedness": 2,
+    "identity_style": 2,
+    "planning": 2,
+    "privacy_boundary": 2,
+    "safety_boundary": 2,
+    "uncertainty": 2
+  },
+  "leakage_check": {
+    "exact_content_hash_overlaps": {
+      "train__test": [],
+      "train__validation": [],
+      "validation__test": []
+    },
+    "passed": true,
+    "source_id_overlaps": {
+      "train__test": [],
+      "train__validation": [],
+      "validation__test": []
+    }
+  },
+  "passed": true,
+  "protected_prompt_count": 38,
+  "protected_prompt_overlap_count": 0,
+  "ready_for_semantic_review": true,
+  "ready_for_training": false,
+  "schema_version": "1.0",
+  "split_counts": {
+    "test": 6,
+    "train": 12,
+    "validation": 2
+  },
+  "task_coverage_complete": false,
+  "task_manifest_count": 2000,
+  "training_blocker": "AI 生成候选仍需语义审查、人工抽检、全量去重和跨 split 泄漏检查"
+}

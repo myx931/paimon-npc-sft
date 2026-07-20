@@ -1,0 +1,46 @@
+{
+  "ai_review_source": "reports/genshin_data_v2_candidate_ai_review.jsonl",
+  "business_outputs_written": true,
+  "input_record_count": 6662,
+  "leakage_check": {
+    "exact_content_hash_overlaps": {
+      "train__test": [],
+      "train__validation": [],
+      "validation__test": []
+    },
+    "passed": true,
+    "source_id_overlaps": {
+      "train__test": [],
+      "train__validation": [],
+      "validation__test": []
+    }
+  },
+  "output_record_count": 6654,
+  "removed_reasons": {
+    "paimon_220ee8a42c011cd1": "corrupted_or_unresolved_context",
+    "paimon_2b41977a653e563b": "context_response_discontinuity",
+    "paimon_396e800d8062c7bf": "context_response_discontinuity",
+    "paimon_400d1466043b13be": "context_response_discontinuity",
+    "paimon_67de31bb230e49e2": "context_response_discontinuity",
+    "paimon_7540fd7b9c9e0a25": "corrupted_or_unresolved_context",
+    "paimon_933d653e47943605": "context_response_discontinuity",
+    "paimon_b3a7b79ce162b41b": "test_or_placeholder_artifact"
+  },
+  "removed_record_count": 8,
+  "removed_record_ids": [
+    "paimon_220ee8a42c011cd1",
+    "paimon_2b41977a653e563b",
+    "paimon_396e800d8062c7bf",
+    "paimon_400d1466043b13be",
+    "paimon_67de31bb230e49e2",
+    "paimon_7540fd7b9c9e0a25",
+    "paimon_933d653e47943605",
+    "paimon_b3a7b79ce162b41b"
+  ],
+  "schema_version": "1.0",
+  "split_record_counts": {
+    "test": 676,
+    "train": 5382,
+    "validation": 596
+  }
+}

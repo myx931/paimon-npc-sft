@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "review_id": "bridge-pilot-v1-user-review",
+  "reviewed_at": "2026-07-20T00:00:00Z",
+  "reviewer_role": "project_owner",
+  "review_scope": "all_pilot_records",
+  "verdict": "pass",
+  "notes": "用户确认人工检验没有问题。该记录只登记结论，不覆盖原始 pilot。",
+  "reviewed_record_ids": [
+    "bridge_v1_001",
+    "bridge_v1_002",
+    "bridge_v1_003",
+    "bridge_v1_004",
+    "bridge_v1_005",
+    "bridge_v1_006",
+    "bridge_v1_007",
+    "bridge_v1_008",
+    "bridge_v1_009",
+    "bridge_v1_010",
+    "bridge_v1_011",
+    "bridge_v1_012",
+    "bridge_v1_013",
+    "bridge_v1_014",
+    "bridge_v1_015",
+    "bridge_v1_016",
+    "bridge_v1_017",
+    "bridge_v1_018",
+    "bridge_v1_019",
+    "bridge_v1_020"
+  ]
+}

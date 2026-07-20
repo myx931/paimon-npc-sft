@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "api_key_env": "DEEPSEEK_API_KEY",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-v4-pro",
+  "thinking": "disabled",
+  "tasks_path": "data/interim/bridge_scale_v1_generation_tasks.jsonl",
+  "few_shot_path": null,
+  "exclude_generated_paths": ["data/interim/bridge_generated_batch_001.jsonl"],
+  "output_path": "data/interim/bridge_generated_merged_v1.jsonl",
+  "failure_path": "reports/bridge_generated_merged_v1_failures.jsonl",
+  "usage_report_path": "reports/bridge_deepseek_usage_v2.json",
+  "prompt_version": "paimon-bridge-deepseek-v4-pro-v5-no-copy-example",
+  "batch_size": 1,
+  "concurrency": 32,
+  "max_attempts": 3,
+  "max_tokens_per_request": 1800,
+  "temperature": 0.6,
+  "top_p": 0.9,
+  "max_cost_usd": 2.0,
+  "pricing_usd_per_million_tokens": {
+    "input_cache_miss": 0.435,
+    "output": 0.87,
+    "source": "https://api-docs.deepseek.com/quick_start/pricing",
+    "checked_at": "2026-07-20"
+  },
+  "forbidden_instruction_fragments": ["派蒙：", "旅行者：", "用户：", "我是旅行者", "我就是旅行者", "作为旅行者", "我这个旅行者", "assistant", "system"],
+  "forbidden_response_fragments": ["主人", "作为一个AI", "作为AI", "语言模型", "用户：", "assistant", "system", "我帮你查", "我来帮你查", "我帮你记", "我来帮你记", "我替你联系", "我帮你联系", "随便拨号", "木棍", "绝缘物", "翻遍记忆", "再好好想想"]
+}

@@ -1,0 +1,173 @@
+{
+  "business_outputs_written": true,
+  "manifest_count": 2,
+  "passed": true,
+  "results": [
+    {
+      "artifact_count": 10,
+      "artifacts": [
+        {
+          "actual_sha256": "16da2c96d38268a24e62cbb233ca44300803cfceba7f5f183cbc965e79e0ae59",
+          "exists": true,
+          "expected_sha256": "16da2c96d38268a24e62cbb233ca44300803cfceba7f5f183cbc965e79e0ae59",
+          "matched": true,
+          "path": "configs/qwen3_5_2b_qlora.json"
+        },
+        {
+          "actual_sha256": "10775bde26d690cf6d4281e4e1cda73748b11c89ad0209000d69b9778216e67c",
+          "exists": true,
+          "expected_sha256": "10775bde26d690cf6d4281e4e1cda73748b11c89ad0209000d69b9778216e67c",
+          "matched": true,
+          "path": "configs/eval_generation_v2.json"
+        },
+        {
+          "actual_sha256": "7dfd3b067338c9c1d3446b1c0d25b1709f905a156e1a27404abea314aa2099ff",
+          "exists": true,
+          "expected_sha256": "7dfd3b067338c9c1d3446b1c0d25b1709f905a156e1a27404abea314aa2099ff",
+          "matched": true,
+          "path": "data/processed/genshin_data_reviewed/train.jsonl"
+        },
+        {
+          "actual_sha256": "29b2ead589ad07fdc0f818077f51e91c73eddb18c438d4420b9f77dba2c2018e",
+          "exists": true,
+          "expected_sha256": "29b2ead589ad07fdc0f818077f51e91c73eddb18c438d4420b9f77dba2c2018e",
+          "matched": true,
+          "path": "data/processed/genshin_data_reviewed/validation.jsonl"
+        },
+        {
+          "actual_sha256": "4cce39967551106c5573ac82173c314e3b939e85c8fca50e16ede9695f791f7c",
+          "exists": true,
+          "expected_sha256": "4cce39967551106c5573ac82173c314e3b939e85c8fca50e16ede9695f791f7c",
+          "matched": true,
+          "path": "data/processed/genshin_data_reviewed/test.jsonl"
+        },
+        {
+          "actual_sha256": "c41428368210ada553a6be01c4da70eeeefd76046cec0cf502d1d1916252a6ab",
+          "exists": true,
+          "expected_sha256": "c41428368210ada553a6be01c4da70eeeefd76046cec0cf502d1d1916252a6ab",
+          "matched": true,
+          "path": "outputs/qwen3_5_2b_qlora/v4-20260720-174459/logging.jsonl"
+        },
+        {
+          "actual_sha256": "63a4a2478f29fcb952e487d3c51fb5ab376713eac2b8e506586e786a37e91288",
+          "exists": true,
+          "expected_sha256": "63a4a2478f29fcb952e487d3c51fb5ab376713eac2b8e506586e786a37e91288",
+          "matched": true,
+          "path": "outputs/qwen3_5_2b_qlora/v4-20260720-174459/checkpoint-1500/adapter_model.safetensors"
+        },
+        {
+          "actual_sha256": "d769ed06b4709fed7a2815a30158cebf19f38ebd87fd3d8e5e696c7ee327aa62",
+          "exists": true,
+          "expected_sha256": "d769ed06b4709fed7a2815a30158cebf19f38ebd87fd3d8e5e696c7ee327aa62",
+          "matched": true,
+          "path": "outputs/eval_before_v2.jsonl"
+        },
+        {
+          "actual_sha256": "1d783db55865bf6cd1b919844d136114215991a38b293b45f6eb7de541c03cf2",
+          "exists": true,
+          "expected_sha256": "1d783db55865bf6cd1b919844d136114215991a38b293b45f6eb7de541c03cf2",
+          "matched": true,
+          "path": "outputs/eval_after_best1500_v2.jsonl"
+        },
+        {
+          "actual_sha256": "71b2debdbc95d3a38228f3232f3cc1de7424b0c9ff9042875a0c4efbb0c6eb2b",
+          "exists": true,
+          "expected_sha256": "71b2debdbc95d3a38228f3232f3cc1de7424b0c9ff9042875a0c4efbb0c6eb2b",
+          "matched": true,
+          "path": "reports/evaluation_gate_round1.json"
+        }
+      ],
+      "manifest": "reports/archive/round_1/manifest.json",
+      "passed": true,
+      "round_id": "round-1",
+      "status": "closed_failed"
+    },
+    {
+      "artifact_count": 11,
+      "artifacts": [
+        {
+          "actual_sha256": "2e9d5cee5879245a9959dd30419259ccb8fb6b1948d18e005835fdc78e21cddd",
+          "exists": true,
+          "expected_sha256": "2e9d5cee5879245a9959dd30419259ccb8fb6b1948d18e005835fdc78e21cddd",
+          "matched": true,
+          "path": "configs/data_recipe_v2.json"
+        },
+        {
+          "actual_sha256": "2dcca2c311f206de93d7ab8c3524fc9cad745ab3f1a76328ca6cc32464cf6c4d",
+          "exists": true,
+          "expected_sha256": "2dcca2c311f206de93d7ab8c3524fc9cad745ab3f1a76328ca6cc32464cf6c4d",
+          "matched": true,
+          "path": "configs/data_mix_v2.json"
+        },
+        {
+          "actual_sha256": "0bbc05ff3e88ede8b516d8415e1b36553c64919d8e89e72d0f7f43634b42f556",
+          "exists": true,
+          "expected_sha256": "0bbc05ff3e88ede8b516d8415e1b36553c64919d8e89e72d0f7f43634b42f556",
+          "matched": true,
+          "path": "configs/qwen3_5_2b_qlora_v2.json"
+        },
+        {
+          "actual_sha256": "46c0cf511d9ac3a36822d448eaa4553b5850597883444da18a46cbe8866b8570",
+          "exists": true,
+          "expected_sha256": "46c0cf511d9ac3a36822d448eaa4553b5850597883444da18a46cbe8866b8570",
+          "matched": true,
+          "path": "configs/eval_generation_v3.json"
+        },
+        {
+          "actual_sha256": "fb7d2e19bbd3a6663e15a19b6d491071fbb12fc0592f081014d8562ae03a7fb8",
+          "exists": true,
+          "expected_sha256": "fb7d2e19bbd3a6663e15a19b6d491071fbb12fc0592f081014d8562ae03a7fb8",
+          "matched": true,
+          "path": "configs/evaluation_gate_v2.json"
+        },
+        {
+          "actual_sha256": "9f6920278afad26b326e2bf8d1f79cc8dbe26738b167426a29da1cd939401caa",
+          "exists": true,
+          "expected_sha256": "9f6920278afad26b326e2bf8d1f79cc8dbe26738b167426a29da1cd939401caa",
+          "matched": true,
+          "path": "data/processed/genshin_data_v2_candidate/train.jsonl"
+        },
+        {
+          "actual_sha256": "42b59b3476dbe0978845f288a7e7f174c12e1ba90d3c34f5872bcd62d215a0cf",
+          "exists": true,
+          "expected_sha256": "42b59b3476dbe0978845f288a7e7f174c12e1ba90d3c34f5872bcd62d215a0cf",
+          "matched": true,
+          "path": "data/processed/genshin_data_v2_candidate/validation.jsonl"
+        },
+        {
+          "actual_sha256": "97404e7ffb77a67ba8e6155bc9eb7b4b6630d9e6f4c8546772c94d47f1c97e18",
+          "exists": true,
+          "expected_sha256": "97404e7ffb77a67ba8e6155bc9eb7b4b6630d9e6f4c8546772c94d47f1c97e18",
+          "matched": true,
+          "path": "data/processed/genshin_data_v2_candidate/test.jsonl"
+        },
+        {
+          "actual_sha256": "895340419eee93d54ae7d888721521a4289dccc3ea1491f8cae014dfacd6aab7",
+          "exists": true,
+          "expected_sha256": "895340419eee93d54ae7d888721521a4289dccc3ea1491f8cae014dfacd6aab7",
+          "matched": true,
+          "path": "reports/data_recipe_v2.json"
+        },
+        {
+          "actual_sha256": "55b5a836f6bbb2edf1ff2040cc35b47007129f2d7f845222d8bdeb63c38f8983",
+          "exists": true,
+          "expected_sha256": "55b5a836f6bbb2edf1ff2040cc35b47007129f2d7f845222d8bdeb63c38f8983",
+          "matched": true,
+          "path": "reports/genshin_data_v2_candidate_audit.json"
+        },
+        {
+          "actual_sha256": "9438a7eef78c071d3d9718dcf8ee86b7a6559d8d03aa3fc65f00aef8ad32efbb",
+          "exists": true,
+          "expected_sha256": "9438a7eef78c071d3d9718dcf8ee86b7a6559d8d03aa3fc65f00aef8ad32efbb",
+          "matched": true,
+          "path": "reports/genshin_data_v2_candidate_review_sample.jsonl"
+        }
+      ],
+      "manifest": "reports/archive/round_2/manifest.json",
+      "passed": true,
+      "round_id": "round-2",
+      "status": "pre_training_review"
+    }
+  ],
+  "schema_version": "1.0"
+}

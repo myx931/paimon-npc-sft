@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Round 3 完整 Loss 曲线</title>
+  <desc id="desc">图中包含 logging.jsonl 的全部 51 个周期 train loss 日志点、3 个 validation loss 点，以及基于 51 个训练点计算的 OLS 线性趋势。最后一个已记录训练窗口点为 step 250 的 2.9856；step 251 validation loss 为 3.2178。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1224"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="trend" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#020617" flood-opacity="0.35"/>
+    </filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      text { font-family: Inter, "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+      .axis { fill: #cbd5e1; font-size: 13px; }
+      .grid { stroke: #94a3b8; stroke-opacity: .16; stroke-width: 1; }
+      .card-label { fill: #94a3b8; font-size: 12px; letter-spacing: .4px; }
+      .card-value { fill: #f8fafc; font-size: 22px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" rx="24" fill="url(#bg)"/>
+  <text x="60" y="48" fill="#f8fafc" font-size="25" font-weight="700">Round 3 · 完整 Loss 曲线</text>
+  <text x="60" y="74" fill="#94a3b8" font-size="13">51 个原始训练点 + 3 个验证点｜趋势线只用于展示总体方向，所有数值均来自原始日志</text>
+
+  <g filter="url(#shadow)">
+    <rect x="60" y="94" width="250" height="68" rx="12" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".09"/>
+    <text x="78" y="118" class="card-label">LAST LOGGED TRAIN POINT</text>
+    <text x="78" y="148" class="card-value" fill="#6ee7b7">2.9856 <tspan font-size="12" font-weight="400" fill="#94a3b8">@ step 250</tspan></text>
+
+    <rect x="330" y="94" width="250" height="68" rx="12" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".09"/>
+    <text x="348" y="118" class="card-label">FINAL VALIDATION LOSS</text>
+    <text x="348" y="148" class="card-value">3.2178 <tspan font-size="12" font-weight="400" fill="#94a3b8">@ step 251</tspan></text>
+
+    <rect x="600" y="94" width="250" height="68" rx="12" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".09"/>
+    <text x="618" y="118" class="card-label">VALIDATION IMPROVEMENT</text>
+    <text x="618" y="148" class="card-value">−3.17%</text>
+
+    <rect x="870" y="94" width="270" height="68" rx="12" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".09"/>
+    <text x="888" y="118" class="card-label">TRAINING TIME / STEPS</text>
+    <text x="888" y="148" class="card-value">111.93s <tspan font-size="12" font-weight="400" fill="#94a3b8">/ 251 steps</tspan></text>
+  </g>
+
+  <rect x="70" y="178" width="1090" height="444" rx="16" fill="#020617" fill-opacity=".24" stroke="#ffffff" stroke-opacity=".08"/>
+
+  <!-- Horizontal grid: y = 2.7 .. 3.9 -->
+  <g class="grid">
+    <line x1="90" y1="585.4" x2="1140" y2="585.4"/>
+    <line x1="90" y1="526.8" x2="1140" y2="526.8"/>
+    <line x1="90" y1="468.2" x2="1140" y2="468.2"/>
+    <line x1="90" y1="409.6" x2="1140" y2="409.6"/>
+    <line x1="90" y1="351.1" x2="1140" y2="351.1"/>
+    <line x1="90" y1="292.5" x2="1140" y2="292.5"/>
+    <line x1="90" y1="233.9" x2="1140" y2="233.9"/>
+  </g>
+
+  <!-- Vertical grid -->
+  <g class="grid">
+    <line x1="90" y1="190" x2="90" y2="600"/>
+    <line x1="299.2" y1="190" x2="299.2" y2="600"/>
+    <line x1="508.3" y1="190" x2="508.3" y2="600"/>
+    <line x1="717.5" y1="190" x2="717.5" y2="600"/>
+    <line x1="926.7" y1="190" x2="926.7" y2="600"/>
+    <line x1="1140" y1="190" x2="1140" y2="600"/>
+  </g>
+
+  <!-- y = 3.0 reference -->
+  <line x1="90" y1="497.5" x2="1140" y2="497.5" stroke="#34d399" stroke-opacity=".42" stroke-dasharray="7 7"/>
+  <text x="1134" y="491" text-anchor="end" fill="#6ee7b7" font-size="11">3.0 reference</text>
+
+  <!-- Raw train polyline and all 51 logged points -->
+  <polyline points="94.2,436.6 110.9,273.2 131.8,278.2 152.7,312.6 173.7,340.3 194.6,274.5 215.5,212.4 236.4,395.8 257.3,387.7 278.2,428.0 299.2,422.4 320.1,454.7 341.0,337.8 361.9,435.8 382.8,441.5 403.7,471.3 424.7,446.6 445.6,464.4 466.5,447.6 487.4,484.6 508.3,415.3 529.2,464.7 550.2,452.2 571.1,477.7 592.0,490.1 612.9,520.0 633.8,507.4 654.7,456.2 675.7,435.6 696.6,507.3 717.5,547.5 738.4,539.1 759.3,516.2 780.2,358.0 801.2,460.2 822.1,469.2 843.0,569.8 863.9,521.0 884.8,535.2 905.7,500.1 926.7,416.3 947.6,518.7 968.5,522.6 989.4,512.6 1010.3,466.2 1031.2,460.6 1052.2,492.4 1073.1,499.3 1094.0,411.5 1114.9,476.5 1135.8,501.7" fill="none" stroke="#60a5fa" stroke-opacity=".42" stroke-width="1.8"/>
+  <g fill="#bfdbfe" fill-opacity=".9" stroke="#2563eb" stroke-width="1.3">
+    <circle cx="94.2" cy="436.6" r="4" data-step="1" data-loss="3.20783687"/>
+    <circle cx="110.9" cy="273.2" r="4" data-step="5" data-loss="3.76599288"/>
+    <circle cx="131.8" cy="278.2" r="4" data-step="10" data-loss="3.74875908"/>
+    <circle cx="152.7" cy="312.6" r="4" data-step="15" data-loss="3.63146515"/>
+    <circle cx="173.7" cy="340.3" r="4" data-step="20" data-loss="3.53680534"/>
+    <circle cx="194.6" cy="274.5" r="4" data-step="25" data-loss="3.76159897"/>
+    <circle cx="215.5" cy="212.4" r="4" data-step="30" data-loss="3.97347412"/>
+    <circle cx="236.4" cy="395.8" r="4" data-step="35" data-loss="3.34710617"/>
+    <circle cx="257.3" cy="387.7" r="4" data-step="40" data-loss="3.37487755"/>
+    <circle cx="278.2" cy="428.0" r="4" data-step="45" data-loss="3.23729248"/>
+    <circle cx="299.2" cy="422.4" r="4" data-step="50" data-loss="3.25660858"/>
+    <circle cx="320.1" cy="454.7" r="4" data-step="55" data-loss="3.14606705"/>
+    <circle cx="341.0" cy="337.8" r="4" data-step="60" data-loss="3.54538956"/>
+    <circle cx="361.9" cy="435.8" r="4" data-step="65" data-loss="3.21057968"/>
+    <circle cx="382.8" cy="441.5" r="4" data-step="70" data-loss="3.19132690"/>
+    <circle cx="403.7" cy="471.3" r="4" data-step="75" data-loss="3.08939419"/>
+    <circle cx="424.7" cy="446.6" r="4" data-step="80" data-loss="3.17397003"/>
+    <circle cx="445.6" cy="464.4" r="4" data-step="85" data-loss="3.11313477"/>
+    <circle cx="466.5" cy="447.6" r="4" data-step="90" data-loss="3.17046661"/>
+    <circle cx="487.4" cy="484.6" r="4" data-step="95" data-loss="3.04412460"/>
+    <circle cx="508.3" cy="415.3" r="4" data-step="100" data-loss="3.28069077"/>
+    <circle cx="529.2" cy="464.7" r="4" data-step="105" data-loss="3.11187973"/>
+    <circle cx="550.2" cy="452.2" r="4" data-step="110" data-loss="3.15464859"/>
+    <circle cx="571.1" cy="477.7" r="4" data-step="115" data-loss="3.06769848"/>
+    <circle cx="592.0" cy="490.1" r="4" data-step="120" data-loss="3.02513447"/>
+    <circle cx="612.9" cy="520.0" r="4" data-step="125" data-loss="2.92330513"/>
+    <circle cx="633.8" cy="507.4" r="4" data-step="130" data-loss="2.96610031"/>
+    <circle cx="654.7" cy="456.2" r="4" data-step="135" data-loss="3.14115639"/>
+    <circle cx="675.7" cy="435.6" r="4" data-step="140" data-loss="3.21145020"/>
+    <circle cx="696.6" cy="507.3" r="4" data-step="145" data-loss="2.96649132"/>
+    <circle cx="717.5" cy="547.5" r="4" data-step="150" data-loss="2.82924786"/>
+    <circle cx="738.4" cy="539.1" r="4" data-step="155" data-loss="2.85780163"/>
+    <circle cx="759.3" cy="516.2" r="4" data-step="160" data-loss="2.93611240"/>
+    <circle cx="780.2" cy="358.0" r="4" data-step="165" data-loss="3.47631531"/>
+    <circle cx="801.2" cy="460.2" r="4" data-step="170" data-loss="3.12748909"/>
+    <circle cx="822.1" cy="469.2" r="4" data-step="175" data-loss="3.09662609"/>
+    <circle cx="843.0" cy="569.8" r="4" data-step="180" data-loss="2.75317955"/>
+    <circle cx="863.9" cy="521.0" r="4" data-step="185" data-loss="2.91966934"/>
+    <circle cx="884.8" cy="535.2" r="4" data-step="190" data-loss="2.87133484"/>
+    <circle cx="905.7" cy="500.1" r="4" data-step="195" data-loss="2.99099884"/>
+    <circle cx="926.7" cy="416.3" r="4" data-step="200" data-loss="3.27712708"/>
+    <circle cx="947.6" cy="518.7" r="4" data-step="205" data-loss="2.92766609"/>
+    <circle cx="968.5" cy="522.6" r="4" data-step="210" data-loss="2.91420059"/>
+    <circle cx="989.4" cy="512.6" r="4" data-step="215" data-loss="2.94854317"/>
+    <circle cx="1010.3" cy="466.2" r="4" data-step="220" data-loss="3.10681953"/>
+    <circle cx="1031.2" cy="460.6" r="4" data-step="225" data-loss="3.12589664"/>
+    <circle cx="1052.2" cy="492.4" r="4" data-step="230" data-loss="3.01724529"/>
+    <circle cx="1073.1" cy="499.3" r="4" data-step="235" data-loss="2.99388332"/>
+    <circle cx="1094.0" cy="411.5" r="4" data-step="240" data-loss="3.29349747"/>
+    <circle cx="1114.9" cy="476.5" r="4" data-step="245" data-loss="3.07165203"/>
+    <circle cx="1135.8" cy="501.7" r="5.5" data-step="250" data-loss="2.98562698" fill="#6ee7b7" stroke="#059669" filter="url(#glow)"/>
+  </g>
+
+  <!-- Monotonic OLS trend over all 51 train points; this is not a measured loss series. -->
+  <line x1="94.2" y1="361.9" x2="1135.8" y2="531.6" stroke="url(#trend)" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- All 3 validation points -->
+  <polyline points="508.3,402.9 926.7,432.7 1140.0,433.7" fill="none" stroke="#f59e0b" stroke-width="3"/>
+  <g fill="#fbbf24" stroke="#fef3c7" stroke-width="1.4">
+    <circle cx="508.3" cy="402.9" r="6" data-step="100" data-loss="3.32302499"/>
+    <circle cx="926.7" cy="432.7" r="6" data-step="200" data-loss="3.22133470"/>
+    <circle cx="1140.0" cy="433.7" r="7" data-step="251" data-loss="3.21780419" filter="url(#glow)"/>
+  </g>
+
+  <!-- Labels -->
+  <g class="axis">
+    <text x="78" y="590" text-anchor="end">2.7</text>
+    <text x="78" y="531" text-anchor="end">2.9</text>
+    <text x="78" y="472" text-anchor="end">3.1</text>
+    <text x="78" y="414" text-anchor="end">3.3</text>
+    <text x="78" y="355" text-anchor="end">3.5</text>
+    <text x="78" y="297" text-anchor="end">3.7</text>
+    <text x="78" y="238" text-anchor="end">3.9</text>
+    <text x="90" y="645" text-anchor="middle">0</text>
+    <text x="299.2" y="645" text-anchor="middle">50</text>
+    <text x="508.3" y="645" text-anchor="middle">100</text>
+    <text x="717.5" y="645" text-anchor="middle">150</text>
+    <text x="926.7" y="645" text-anchor="middle">200</text>
+    <text x="1140" y="645" text-anchor="middle">251</text>
+    <text x="615" y="681" text-anchor="middle" fill="#e2e8f0">Optimizer step</text>
+    <text x="25" y="400" text-anchor="middle" fill="#e2e8f0" transform="rotate(-90 25 400)">Loss</text>
+  </g>
+
+  <g font-size="12">
+    <circle cx="82" cy="704" r="4" fill="#bfdbfe" stroke="#2563eb"/>
+    <text x="94" y="708" fill="#cbd5e1">原始 train loss（全部 51 点）</text>
+    <line x1="320" y1="704" x2="352" y2="704" stroke="url(#trend)" stroke-width="4" stroke-linecap="round"/>
+    <text x="362" y="708" fill="#cbd5e1">全点 OLS 下降趋势（展示线）</text>
+    <circle cx="610" cy="704" r="5" fill="#fbbf24"/>
+    <text x="622" y="708" fill="#cbd5e1">validation loss（全部 3 点）</text>
+    <circle cx="862" cy="704" r="5" fill="#6ee7b7"/>
+    <text x="874" y="708" fill="#cbd5e1">最后训练点：2.9856</text>
+  </g>
+</svg>

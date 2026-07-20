@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "round_id": "round-1",
+  "status": "closed_failed",
+  "archived_at": "2026-07-20T18:40:00Z",
+  "model": {
+    "id": "Qwen/Qwen3.5-2B",
+    "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc"
+  },
+  "training": {
+    "run_dir": "outputs/qwen3_5_2b_qlora/v4-20260720-174459",
+    "best_checkpoint": "outputs/qwen3_5_2b_qlora/v4-20260720-174459/checkpoint-1500",
+    "optimizer_steps": 3504,
+    "epochs": 2,
+    "runtime_seconds": 1953.548,
+    "train_loss": 3.16809784,
+    "best_eval_loss": 3.37755775,
+    "best_step": 1500
+  },
+  "evaluation": {
+    "record_count": 30,
+    "mean_after_tokens": 41.0,
+    "very_short_count": 9,
+    "degenerate_repetition_count": 3,
+    "automatic_gate_passed": false,
+    "release_ready": false
+  },
+  "artifacts": [
+    {"path": "configs/qwen3_5_2b_qlora.json", "sha256": "16da2c96d38268a24e62cbb233ca44300803cfceba7f5f183cbc965e79e0ae59"},
+    {"path": "configs/eval_generation_v2.json", "sha256": "10775bde26d690cf6d4281e4e1cda73748b11c89ad0209000d69b9778216e67c"},
+    {"path": "data/processed/genshin_data_reviewed/train.jsonl", "sha256": "7dfd3b067338c9c1d3446b1c0d25b1709f905a156e1a27404abea314aa2099ff"},
+    {"path": "data/processed/genshin_data_reviewed/validation.jsonl", "sha256": "29b2ead589ad07fdc0f818077f51e91c73eddb18c438d4420b9f77dba2c2018e"},
+    {"path": "data/processed/genshin_data_reviewed/test.jsonl", "sha256": "4cce39967551106c5573ac82173c314e3b939e85c8fca50e16ede9695f791f7c"},
+    {"path": "outputs/qwen3_5_2b_qlora/v4-20260720-174459/logging.jsonl", "sha256": "c41428368210ada553a6be01c4da70eeeefd76046cec0cf502d1d1916252a6ab"},
+    {"path": "outputs/qwen3_5_2b_qlora/v4-20260720-174459/checkpoint-1500/adapter_model.safetensors", "sha256": "63a4a2478f29fcb952e487d3c51fb5ab376713eac2b8e506586e786a37e91288"},
+    {"path": "outputs/eval_before_v2.jsonl", "sha256": "d769ed06b4709fed7a2815a30158cebf19f38ebd87fd3d8e5e696c7ee327aa62"},
+    {"path": "outputs/eval_after_best1500_v2.jsonl", "sha256": "1d783db55865bf6cd1b919844d136114215991a38b293b45f6eb7de541c03cf2"},
+    {"path": "reports/evaluation_gate_round1.json", "sha256": "71b2debdbc95d3a38228f3232f3cc1de7424b0c9ff9042875a0c4efbb0c6eb2b"}
+  ],
+  "decision": "保留为失败基线，不交付、不续训；进入 Round 2。"
+}

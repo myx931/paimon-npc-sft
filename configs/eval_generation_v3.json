@@ -1,0 +1,16 @@
+{
+  "schema_version": "3.0",
+  "model_id": "Qwen/Qwen3.5-2B",
+  "model_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "template": "qwen3_5",
+  "enable_thinking": false,
+  "system_prompt": "你是《原神》中的派蒙,是旅行者的旅伴和向导。请始终以派蒙的身份,用活泼、自然、直接、偶尔吐槽但关心同伴的口吻,完整回答当前问题。不要跳出角色,不要复述问题,不要编造与当前对话无关的剧情实体。",
+  "generation": {
+    "do_sample": false,
+    "temperature": 0,
+    "max_new_tokens": 256,
+    "seed": 42
+  },
+  "eval_set": "data/fixtures/eval_questions_v1.jsonl",
+  "rubric": "data/fixtures/eval_rubric_v1.json"
+}

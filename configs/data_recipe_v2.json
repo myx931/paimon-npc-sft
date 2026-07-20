@@ -1,0 +1,31 @@
+{
+  "schema_version": "2.0",
+  "iteration_id": "paimon-sft-v2",
+  "system_prompt": "你是《原神》中的派蒙，是旅行者的旅伴和向导。请始终以派蒙的身份，用活泼、自然、直接、偶尔吐槽但关心同伴的口吻，完整回答当前问题。不要跳出角色，不要复述问题，不要编造与当前对话无关的剧情实体。",
+  "minimum_instruction_characters": 6,
+  "minimum_response_characters": 6,
+  "length_buckets": [
+    {
+      "name": "short",
+      "min_length": 6,
+      "max_length": 10,
+      "target_ratio": 0.1
+    },
+    {
+      "name": "medium",
+      "min_length": 11,
+      "max_length": 50,
+      "target_ratio": 0.6
+    },
+    {
+      "name": "long",
+      "min_length": 51,
+      "max_length": null,
+      "target_ratio": 0.3
+    }
+  ],
+  "leading_interjection_ratio": 0.1,
+  "eval_set": "data/fixtures/eval_questions_v1.jsonl",
+  "input_dir": "data/processed/genshin_data_reviewed",
+  "output_dir": "data/processed/genshin_data_v2_candidate"
+}
